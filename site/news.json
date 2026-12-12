@@ -1,0 +1,25 @@
+{
+  "checked": "2026-12-12T13:18:07.774811+00:00",
+  "sources": {
+    "Nature": "ok",
+    "Terence Tao": "ok",
+    "Lean Mathlib": "error: HTTP Error 404: Not Found",
+    "arXiv": "error: HTTP Error 429: Too Many Requests"
+  },
+  "items": [
+    {
+      "title": "G.R.H. Polymath",
+      "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/",
+      "source": "Terence Tao",
+      "date": "Wed, 25 Nov 2026 05:29:41 +0000",
+      "kind": "news"
+    },
+    {
+      "title": "Even more posts, opinion pieces, interviews, and position statements",
+      "url": "https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/",
+      "source": "Terence Tao",
+      "date": "Sun, 22 Nov 2026 01:19:10 +0000",
+      "kind": "news"
+    }
+  ]
+}
