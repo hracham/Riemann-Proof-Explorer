@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlparse
 p=Path('site/news.json')
 old=json.loads(p.read_text()) if p.exists() else {'items':[]}
-items={x['url']:x for x in old['items']}; status={}
+items={x['url']:x for x in old['items'] if not x.get('url','').endswith('/Riemann-Proof-Explorer/updates.html')}; status={}
 feeds={'Nature':'https://www.nature.com/nature.rss','Terence Tao':'https://terrytao.wordpress.com/feed/','Lean Mathlib':'https://leanprover-community.github.io/blog/rss.xml','arXiv':'https://rss.arxiv.org/rss/math.NT'}
 for name,url in feeds.items():
  try:
@@ -22,12 +22,4 @@ for name,url in feeds.items():
  print(f'{name}: {status[name]}')
 if not any(v == 'ok' for v in status.values()):
  raise SystemExit('All feeds unavailable; preserving existing archive')
-editorial_url='https://hracham.github.io/Riemann-Proof-Explorer/updates.html'
-items[editorial_url]={
- 'title':'Հայերեն ամփոփում․ ի՞նչ է կատարվում Ռիմանի հիպոթեզի հնարավոր ապացույցի շուրջ',
- 'url':editorial_url,
- 'source':'Riemann Lab · խմբագրական',
- 'date':'2026-12-12',
- 'kind':'analysis'
-}
 p.write_text(json.dumps({'checked':datetime.now(timezone.utc).isoformat(),'sources':status,'items':list(items.values())},ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
