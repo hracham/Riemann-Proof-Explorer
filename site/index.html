@@ -241,7 +241,8 @@ header{position:sticky;top:0;z-index:10;box-shadow:0 6px 22px #050d1955}nav stro
 <p>2026 թվականի նոյեմբերի 20-ին հրապարակված Ալփոգե–Claude հնարավոր ապացույցի ամենաուժեղ հաստատումը Lean-ի ֆորմալ ստուգումն է։ Սա նշանակում է, որ համապատասխան մաթեմատիկական պնդումը հետևում է ստուգիչների կողմից ընդունված ֆորմալ քայլերից։ Միևնույն ժամանակ մաթեմատիկոսները շարունակում են բացատրել, պարզեցնել և անկախորեն հասկանալ ապացույցի բովանդակությունը։</p>
 <p>Նոր քննարկումները, կարճացված կոդը և մարդկային լեզվով աշխատանքները կարևոր առաջընթաց են, սակայն չեն նշանակում, որ ամբողջ գիտական վերանայումն ավարտվել է։ Clay Mathematics Institute-ը դեռ չի հայտարարել Ռիմանի հիպոթեզի համար հազարամյակի մրցանակ շնորհելու մասին։</p>
 <p><strong>Եզրակացություն․</strong> ֆորմալ ստուգված ապացույց կա, իսկ դրա մարդկային գիտական յուրացումն ու պաշտոնական ճանաչումը տարբեր, դեռ չավարտված փուլեր են։</p>
-<p style="font-size:.88em;opacity:.85">Վերջին խմբագրական վերանայում՝ 12 դեկտեմբերի 2026 թ. · Նորություններում հրապարակման օրն ու հնարավոր հետագա վերանայման օրը տարբերակվում են ըստ աղբյուրների։</p>
+<p style="font-size:.88em;opacity:.85"><strong>Աղբյուրների մասին․</strong> վերևում տրված հղումները տանում են հեղինակների, հետազոտական խմբերի, գիտական կազմակերպությունների և մասնագիտական լրատվամիջոցների բնօրինակ հրապարակումներին։ Հայերեն վերնագրերն ու բացատրությունները Riemann Lab-ի խմբագրական ամփոփումներն են, այլ ոչ թե աղբյուրների պաշտոնական հայերեն թարգմանությունները։ «Ավտոմատ հայտնաբերված» նյութերը դեռ խմբագրական ստուգված ամփոփում չունեն։</p>
+<p style="font-size:.88em;opacity:.85"><strong>Վերջին խմբագրական ստուգում՝ 12 դեկտեմբերի 2026 թ.</strong> Այս ամսաթիվը փոխվում է միայն բովանդակությունը կրկին ստուգելուց և ամփոփումը թարմացնելուց հետո։ Ամենօրյա ավտոմատ աղբյուրների ստուգման պահը ցուցադրվում է առանձին։</p>
 </section>
 </section>
 <script>
@@ -268,11 +269,16 @@ fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.j
 const curated=res[0].status==='fulfilled'?res[0].value:{items:[]};
 const auto=res[1].status==='fulfilled'?res[1].value:{items:[]};
 const clean=x=>(x||'').replace(/\/$/,'').split('?')[0];
-const used=new Set(),all=[];
-for(const n of curated.items||[]){if(n.url&&!used.has(clean(n.url))){all.push({...n,auto:false});used.add(clean(n.url));}}
-for(const n of auto.items||[]){if(n.url&&!used.has(clean(n.url))&&!clean(n.url).endsWith('/updates.html')){all.push({...n,auto:true});used.add(clean(n.url));}}
-all.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-root.textContent='';for(const n of all)card(n,n.auto);
+const used=new Set(),reviewed=[],discovered=[];
+for(const n of curated.items||[]){if(n.url&&!used.has(clean(n.url))&&!clean(n.url).endsWith('/updates.html')){reviewed.push({...n,auto:false});used.add(clean(n.url));}}
+for(const n of auto.items||[]){if(n.url&&!used.has(clean(n.url))&&!clean(n.url).endsWith('/updates.html')){discovered.push({...n,auto:true});used.add(clean(n.url));}}
+reviewed.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+const parseDate=(value)=>{const t=Date.parse(value||'');return Number.isFinite(t)?t:0;};
+discovered.sort((a,b)=>parseDate(b.date)-parseDate(a.date));
+root.textContent='';
+for(const n of reviewed)card(n,false);
+if(discovered.length){const h=document.createElement('h3');h.textContent='Լրացուցիչ հայտնաբերված հրապարակումներ';h.style.marginTop='24px';root.append(h);const p=document.createElement('p');p.textContent='Այս նյութերը հայտնաբերվել են աղբյուրների ավտոմատ ստուգմամբ և դեռ չունեն ստուգված հայերեն ամփոփում։';root.append(p);for(const n of discovered)card(n,true);}
+const all=[...reviewed,...discovered];
 const checked=auto.checked?new Date(auto.checked).toLocaleString('hy-AM',{timeZone:'Asia/Yerevan'}):'';
 status.textContent='Հայերեն խմբագրական ամփոփումներ՝ '+(curated.items||[]).length+' · Խմբագրական վերանայում՝ '+(curated.updated||'անհայտ')+(checked?' · Նորությունների ավտոմատ ստուգում՝ '+checked:'')+'։';
 if(!all.length)status.textContent='Նորությունները ժամանակավորապես հասանելի չեն։';
