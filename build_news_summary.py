@@ -61,3 +61,21 @@ payload = {
     json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
 )
 print(f"Built Armenian summary: {count} words, last reviewed {payload['reviewed_through']}")
+
+# Prepare the published HTML with the separate Armenian glossary module.
+# The repository's large original HTML is left untouched by the connector.
+index_path = SITE / "index.html"
+html = index_path.read_text(encoding="utf-8")
+old = "Հնարավոր է ընտրել հատուկ մաթեմատիկական ձևեր, որոնք միասին ընդգրկում են անհրաժեշտ տարածության գրեթե ամբողջը։ Միաժամանակ վերահսկվում են դրանց չափերն ու համապատասխան ցանցի ինդեքսը։"
+new = "Կառուցվում են բավարար թվով գծորեն անկախ ավտոմորֆ ձևեր, որոնց գծային թաղանթի չափողականությունը մոտ է անհրաժեշտ տարածության չափողականությանը։ Միաժամանակ վերահսկվում են դրանց թետա արտապատկերումների հետ կապված նորմերը և համապատասխան ցանցի ինդեքսը։"
+html = html.replace(old, new)
+html = html.replace(r"\(L\)-ֆունկցիաների", "L-ֆունկցիաների")
+tag = '<script src="glossary.js"></script>'
+if tag not in html:
+    if "</body>" not in html:
+        raise SystemExit("Missing closing body tag")
+    html = html.replace("</body>", tag + "</body>", 1)
+if not (SITE / "glossary.js").is_file():
+    raise SystemExit("Missing glossary module")
+index_path.write_text(html, encoding="utf-8")
+print("Prepared Armenian interactive glossary")
