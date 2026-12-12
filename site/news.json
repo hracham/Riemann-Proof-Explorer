@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-12T13:18:07.774811+00:00",
+  "checked": "2026-12-12T13:19:35.643075+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
-    "Lean Mathlib": "error: HTTP Error 404: Not Found",
-    "arXiv": "error: HTTP Error 429: Too Many Requests"
+    "Lean Mathlib": "ok",
+    "arXiv": "ok"
   },
   "items": [
     {
@@ -19,6 +19,13 @@
       "url": "https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/",
       "source": "Terence Tao",
       "date": "Sun, 22 Nov 2026 01:19:10 +0000",
+      "kind": "news"
+    },
+    {
+      "title": "Lean verification of the Riemann Hypothesis",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "source": "Lean Mathlib",
+      "date": "Sat, 21 Nov 2026 13:55:00 GMT",
       "kind": "news"
     }
   ]
