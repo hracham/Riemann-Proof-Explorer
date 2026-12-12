@@ -225,31 +225,57 @@ header{position:sticky;top:0;z-index:10;box-shadow:0 6px 22px #050d1955}nav stro
 @media(max-width:900px){.launch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:530px){.launchpad{padding:15px}.launch-grid{grid-template-columns:1fr 1fr;gap:8px}.launch-tile{padding:12px 10px;min-height:158px}.launch-title{font-size:15px}.launch-desc{font-size:12px}.launch-icon{font-size:22px}.backtop{bottom:12px;right:12px}nav{gap:5px}nav a{font-size:12px;margin-right:8px}.hero{padding-top:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.launch-tile,.action-button{transition:none}}
 </style></head><body><header><nav><strong>RH / LAB</strong><div><a href="#prime">Փորձեր</a><a href="#zeros">Զրոներ</a><a href="#proof">Ապացույց</a><a href="#verify">Ստուգում</a></div></nav></header><main><section class="hero"><div class="eyebrow">ԲԱՑ ՄԱԹԵՄԱՏԻԿԱԿԱՆ ԼԱԲՈՐԱՏՈՐԻԱ</div><h1>Ռիմանի վարկած.<br>պարզ թվերից մինչև ապացույց</h1><p>Հաշվիր, համեմատիր և ուսումնասիրիր իրական Lean կոդը։ Թվային փորձերն ու ձևական ապացույցի ստուգումը դիտարկվում են առանձին։</p><div class="intro-cta"><a class="action-button" href="#start">▶ Բացել գործիքները</a><a class="action-button ghost" href="#prime">👁 Նախ տեսնել գրաֆիկները</a></div><div class="links"><a href="https://github.com/leanprover-community/riemann-hypothesis" target="_blank" rel="noopener">Lean համայնքի պահոց</a><a href="https://www.claymath.org/millennium/riemann-hypothesis/" target="_blank" rel="noopener">Clay-ի պաշտոնական կարգավիճակ</a></div>
-</section><section class="card full" id="news"><h2>Ռիմանի հիպոթեզի նորություններ</h2><p>Ավտոմատ հավաքագրված հրապարակումներ. դրանք անկախ հաստատում կամ պաշտոնական ճանաչում չեն։</p><p id="newsStatus">Բեռնվում է…</p><div id="newsItems"></div><p><a href="https://www.claymath.org/millennium/riemann-hypothesis/">Clay — պաշտոնական կարգավիճակ</a> · <a href="https://math.mit.edu/~drew/">Andrew Sutherland</a></p></section><script>
+</section><section class="card full" id="news" aria-labelledby="newsHeading">
+<h2 id="newsHeading">Ռիմանի հիպոթեզի նորություններ և գիտական քննարկումներ</h2>
+<p>Ալփոգե–Claude հնարավոր ապացույցի զարգացումները՝ ստուգված սկզբնաղբյուրներով և հայերեն պարզաբանումներով։ Նախ՝ յուրաքանչյուր հրապարակում առանձին, վերջում՝ ընդհանուր եզրակացություն։</p>
+<div style="border:1px solid #5794b8;border-radius:14px;padding:17px;margin:16px 0;background:rgba(45,125,173,.09)">
+<h3 style="margin:0 0 9px">Ի՞նչ է հայտնի այս պահին</h3>
+<p style="margin:5px 0"><strong>Ֆորմալ ապացույց․</strong> Lean/Mathlib-ը հաստատել է կոդի ստուգումը և ապացուցվող պնդման ճիշտ ձևակերպումը։</p>
+<p style="margin:5px 0"><strong>Մաթեմատիկական վերանայում․</strong> մարդկային լեզվով մանրամասն բացատրությունն ու անկախ ուսումնասիրությունը շարունակվում են։</p>
+<p style="margin:5px 0"><strong>Clay-ի պաշտոնական ճանաչում․</strong> մրցանակ դեռ չի շնորհվել։</p>
+</div>
+<p id="newsStatus" role="status">Բեռնվում են աղբյուրները…</p>
+<div id="newsItems"></div>
+<section id="newsConclusion" style="border-top:2px solid #5794b8;margin-top:25px;padding-top:18px" aria-labelledby="newsConclusionHeading">
+<h3 id="newsConclusionHeading">Ընդհանուր ամփոփում․ ի՞նչ է փոխվել</h3>
+<p>2026 թվականի նոյեմբերի 20-ին հրապարակված Ալփոգե–Claude հնարավոր ապացույցի ամենաուժեղ հաստատումը Lean-ի ֆորմալ ստուգումն է։ Սա նշանակում է, որ համապատասխան մաթեմատիկական պնդումը հետևում է ստուգիչների կողմից ընդունված ֆորմալ քայլերից։ Միևնույն ժամանակ մաթեմատիկոսները շարունակում են բացատրել, պարզեցնել և անկախորեն հասկանալ ապացույցի բովանդակությունը։</p>
+<p>Նոր քննարկումները, կարճացված կոդը և մարդկային լեզվով աշխատանքները կարևոր առաջընթաց են, սակայն չեն նշանակում, որ ամբողջ գիտական վերանայումն ավարտվել է։ Clay Mathematics Institute-ը դեռ չի հայտարարել Ռիմանի հիպոթեզի համար հազարամյակի մրցանակ շնորհելու մասին։</p>
+<p><strong>Եզրակացություն․</strong> ֆորմալ ստուգված ապացույց կա, իսկ դրա մարդկային գիտական յուրացումն ու պաշտոնական ճանաչումը տարբեր, դեռ չավարտված փուլեր են։</p>
+<p style="font-size:.88em;opacity:.85">Վերջին խմբագրական վերանայում՝ 12 դեկտեմբերի 2026 թ. · Նորություններում հրապարակման օրն ու հնարավոր հետագա վերանայման օրը տարբերակվում են ըստ աղբյուրների։</p>
+</section>
+</section>
+<script>
 (function(){
-const root=document.getElementById('newsItems'),status=document.getElementById('newsStatus');
-const card=(n,auto=false)=>{
+const root=document.getElementById('newsItems'),status=document.getElementById('newsStatus'),summary=document.getElementById('newsConclusion');
+function card(n,auto){
 if(!/^https?:\/\//.test(n.url||''))return;
-const article=document.createElement('article');article.style.cssText='margin:15px 0;padding:17px;border:1px solid #8885;border-radius:12px';
-const cat=document.createElement('div');cat.style.cssText='font-size:.82em;opacity:.8;margin-bottom:5px';cat.textContent=(n.category|| (auto?'Ավտոմատ հայտնաբերված աղբյուր':'Հրապարակում'))+' · '+(n.date||'');
-const h=document.createElement('h3');h.style.cssText='margin:0 0 7px;line-height:1.4';h.textContent=n.title;
-const p=document.createElement('p');p.style.cssText='margin:0 0 9px';p.textContent=n.summary||'Ավտոմատ հայտնաբերված հրապարակում. հայերեն խմբագրական ամփոփումը դեռ պատրաստ չէ։ Նյութը կարդալու համար բացեք սկզբնաղբյուրը։';
-const meta=document.createElement('div');meta.style.cssText='font-size:.9em';
-const a=document.createElement('a');a.href=n.url;a.textContent=(n.url.includes('/updates.html'))?'Կարդալ հայերեն ամբողջ ակնարկը':'Կարդալ ամբողջական սկզբնաղբյուրը';a.target='_blank';a.rel='noopener noreferrer';meta.textContent=(n.source||'Սկզբնաղբյուր')+' · ';meta.append(a);
-article.append(cat,h,p,meta);root.append(article);
-};
+const article=document.createElement('article');
+article.style.cssText='margin:15px 0;padding:17px;border:1px solid #8885;border-radius:12px';
+const date=document.createElement('div');date.style.cssText='font-size:.84em;opacity:.8;margin-bottom:6px';
+date.textContent=(n.date||'Ամսաթիվը չի հաստատվել')+' · '+(n.category||(auto?'Ավտոմատ հայտնաբերված հրապարակում':'Հետազոտություն'));
+const h=document.createElement('h3');h.style.cssText='margin:0 0 8px;line-height:1.45';h.textContent=n.title||'Նոր հրապարակում';
+const p=document.createElement('p');p.style.cssText='margin:0 0 9px';
+p.textContent=n.summary||'Նոր հայտնաբերված հրապարակում. հայերեն խմբագրական ամփոփումը դեռ պատրաստ չէ։ Մանրամասները կարելի է կարդալ սկզբնաղբյուրում։';
+const meta=document.createElement('div');meta.style.cssText='font-size:.92em';
+meta.append(document.createTextNode((n.source||'Սկզբնաղբյուր')+' · '));
+const link=document.createElement('a');link.href=n.url;link.textContent='Կարդալ ամբողջական սկզբնաղբյուրը';link.target='_blank';link.rel='noopener noreferrer';meta.append(link);
+article.append(date,h,p,meta);root.append(article);
+}
 Promise.allSettled([
-fetch('curated-news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('curated');return r.json()}),
-fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('auto');return r.json()})
-]).then(results=>{
-root.textContent='';
-const curated=results[0].status==='fulfilled'?results[0].value:{items:[]};
-const automatic=results[1].status==='fulfilled'?results[1].value:{items:[]};
-const used=new Set();for(const n of curated.items||[]){card(n);used.add(n.url.replace(/\/$/,''));}
-for(const n of (automatic.items||[]).slice().reverse()){if(!used.has((n.url||'').replace(/\/$/,''))){card(n,true);used.add((n.url||'').replace(/\/$/,''));}}
-const checked=automatic.checked?new Date(automatic.checked).toLocaleString('hy-AM',{timeZone:'Asia/Yerevan'}):'';
-status.textContent='Խմբագրական աղբյուրներ՝ '+(curated.items||[]).length+' · Հայերեն ամփոփումների վերանայում՝ '+(curated.updated||'անհայտ')+(checked?' · Ավտոմատ ստուգում՝ '+checked:'')+'. Նոր ավտոմատ հոդվածները կարող են դեռ հայերեն ամփոփում չունենալ։';
-if(!root.children.length)status.textContent='Նորությունների ցանկը ժամանակավորապես անհասանելի է։';
+fetch('curated-news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}),
+fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()})
+]).then(res=>{
+const curated=res[0].status==='fulfilled'?res[0].value:{items:[]};
+const auto=res[1].status==='fulfilled'?res[1].value:{items:[]};
+const clean=x=>(x||'').replace(/\/$/,'').split('?')[0];
+const used=new Set(),all=[];
+for(const n of curated.items||[]){if(n.url&&!used.has(clean(n.url))){all.push({...n,auto:false});used.add(clean(n.url));}}
+for(const n of auto.items||[]){if(n.url&&!used.has(clean(n.url))&&!clean(n.url).endsWith('/updates.html')){all.push({...n,auto:true});used.add(clean(n.url));}}
+all.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+root.textContent='';for(const n of all)card(n,n.auto);
+const checked=auto.checked?new Date(auto.checked).toLocaleString('hy-AM',{timeZone:'Asia/Yerevan'}):'';
+status.textContent='Հայերեն խմբագրական ամփոփումներ՝ '+(curated.items||[]).length+' · Խմբագրական վերանայում՝ '+(curated.updated||'անհայտ')+(checked?' · Նորությունների ավտոմատ ստուգում՝ '+checked:'')+'։';
+if(!all.length)status.textContent='Նորությունները ժամանակավորապես հասանելի չեն։';
 });
 })();
 </script>
