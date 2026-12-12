@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T14:04:13.758874+00:00",
+  "checked": "2026-12-12T14:10:29.779333+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -27,13 +27,6 @@
       "source": "Lean Mathlib",
       "date": "Sat, 21 Nov 2026 13:55:00 GMT",
       "kind": "news"
-    },
-    {
-      "title": "Հայերեն ամփոփում․ ի՞նչ է կատարվում Ռիմանի հիպոթեզի հնարավոր ապացույցի շուրջ",
-      "url": "https://hracham.github.io/Riemann-Proof-Explorer/updates.html",
-      "source": "Riemann Lab · խմբագրական",
-      "date": "2026-12-12",
-      "kind": "analysis"
     }
   ]
 }
