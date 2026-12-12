@@ -225,7 +225,41 @@ header{position:sticky;top:0;z-index:10;box-shadow:0 6px 22px #050d1955}nav stro
 @media(max-width:900px){.launch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:530px){.launchpad{padding:15px}.launch-grid{grid-template-columns:1fr 1fr;gap:8px}.launch-tile{padding:12px 10px;min-height:158px}.launch-title{font-size:15px}.launch-desc{font-size:12px}.launch-icon{font-size:22px}.backtop{bottom:12px;right:12px}nav{gap:5px}nav a{font-size:12px;margin-right:8px}.hero{padding-top:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.launch-tile,.action-button{transition:none}}
 </style></head><body><header><nav><strong>RH / LAB</strong><div><a href="#prime">Փորձեր</a><a href="#zeros">Զրոներ</a><a href="#proof">Ապացույց</a><a href="#verify">Ստուգում</a></div></nav></header><main><section class="hero"><div class="eyebrow">ԲԱՑ ՄԱԹԵՄԱՏԻԿԱԿԱՆ ԼԱԲՈՐԱՏՈՐԻԱ</div><h1>Ռիմանի վարկած.<br>պարզ թվերից մինչև ապացույց</h1><p>Հաշվիր, համեմատիր և ուսումնասիրիր իրական Lean կոդը։ Թվային փորձերն ու ձևական ապացույցի ստուգումը դիտարկվում են առանձին։</p><div class="intro-cta"><a class="action-button" href="#start">▶ Բացել գործիքները</a><a class="action-button ghost" href="#prime">👁 Նախ տեսնել գրաֆիկները</a></div><div class="links"><a href="https://github.com/leanprover-community/riemann-hypothesis" target="_blank" rel="noopener">Lean համայնքի պահոց</a><a href="https://www.claymath.org/millennium/riemann-hypothesis/" target="_blank" rel="noopener">Clay-ի պաշտոնական կարգավիճակ</a></div>
-</section><section class="card full" id="news"><h2>Ռիմանի հիպոթեզի նորություններ</h2><p>Ավտոմատ հավաքագրված հրապարակումներ. դրանք անկախ հաստատում կամ պաշտոնական ճանաչում չեն։</p><p id="newsStatus">Բեռնվում է…</p><div id="newsItems"></div><p><a href="https://www.claymath.org/millennium/riemann-hypothesis/">Clay — պաշտոնական կարգավիճակ</a> · <a href="https://math.mit.edu/~drew/">Andrew Sutherland</a></p></section><script>fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{document.getElementById('newsStatus').textContent=d.checked?'Վերջին փորձ՝ '+d.checked+' | '+Object.entries(d.sources).map(([k,v])=>k+': '+(v==='ok'?'✓':'չհաջողվեց')).join(' · '):'Առաջին ավտոմատ ստուգումը դեռ չի կատարվել։';const root=document.getElementById('newsItems');for(const n of [...d.items].reverse()){const p=document.createElement('p'),a=document.createElement('a');if(!/^https?:\/\//.test(n.url))continue;a.href=n.url;a.textContent=n.title;a.target='_blank';a.rel='noopener noreferrer';p.append(a,document.createTextNode(' — '+n.source+' · '+n.date));root.append(p)}}).catch(()=>document.getElementById('newsStatus').textContent='Նորությունները հասանելի չեն։ Բացեք կայքը HTTP սերվերով։');</script>
+</section><section class="card full" id="news"><h2>Ռիմանի հիպոթեզի նորություններ</h2><p>Ավտոմատ հավաքագրված հրապարակումներ. դրանք անկախ հաստատում կամ պաշտոնական ճանաչում չեն։</p><p id="newsStatus">Բեռնվում է…</p><div id="newsItems"></div><p><a href="https://www.claymath.org/millennium/riemann-hypothesis/">Clay — պաշտոնական կարգավիճակ</a> · <a href="https://math.mit.edu/~drew/">Andrew Sutherland</a></p></section><script>
+const armenianNews={
+ "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/":{
+  heading:"Մաթեմատիկոսները համատեղ ուսումնասիրում են ապացույցը",
+  summary:"Նոյեմբերի 24-ին Տաոյի բլոգում Սահայը, Սավինը և Սիլբերմանը առաջարկել են Polymath համատեղ նախագիծ՝ Lean ապացույցի գաղափարները պարզաբանելու և մարդկանց համար հասկանալի ապացույց պատրաստելու նպատակով։ Սա դեռ վերջնական մարդկային վերանայում չէ։"
+ },
+ "https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/":{
+  heading:"Տաոն հավաքել է մաթեմատիկայի և AI-ի շուրջ կարծիքներ",
+  summary:"Նոյեմբերի 21-ի հրապարակումը տարբեր հոդվածների ու հայտարարությունների հղումների ժողովածու է, այդ թվում՝ Ռիմանի հիպոթեզի հայտարարված ապացույցի վերաբերյալ։ Այն Տաոյի սեփական նոր ապացույցը կամ վերջնական գնահատականը չէ։"
+ },
+ "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/":{
+  heading:"Lean/Mathlib-ը հաստատել է ֆորմալ ապացույցի ճշտությունը",
+  summary:"Նոյեմբերի 21-ին Lean FRO-ն ու Mathlib Initiative-ը պաշտոնապես հայտնել են, որ ստուգել են Ռիմանի հիպոթեզի ճիշտ ձևակերպումն ու Ալփոգեի Lean ապացույցը՝ ներառյալ անկախ ստուգիչներով։ Սակայն մաթեմատիկական գաղափարների մարդկային բացատրությունը առանձին աշխատանք է։"
+ },
+ "https://hracham.github.io/Riemann-Proof-Explorer/updates.html":{
+  heading:"Ընդհանուր պատկերը՝ 2 րոպեում, հայերեն",
+  summary:"Ի՞նչն է հաստատվել համակարգչային ստուգմամբ, ի՞նչ են ուսումնասիրում մաթեմատիկոսները, և ինչո՞ւ դա դեռ չի նշանակում Clay-ի մրցանակի պաշտոնական ճանաչում։"
+ }
+};
+fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{
+const dt=d.checked?new Date(d.checked).toLocaleString('hy-AM',{timeZone:'Asia/Yerevan'}):'';
+document.getElementById('newsStatus').textContent=d.checked?'Վերջին ավտոմատ ստուգում՝ '+dt+' · Աղբյուրներ՝ '+Object.entries(d.sources).map(([k,v])=>k+': '+(v==='ok'?'✓':'խափանում')).join(' · '):'Առաջին ավտոմատ ստուգումը դեռ չի կատարվել։';
+const root=document.getElementById('newsItems');root.textContent='';
+for(const n of [...d.items].reverse()){
+if(!/^https?:\/\//.test(n.url))continue;
+const data=armenianNews[n.url]||{heading:n.title,summary:'Այս նոր հրապարակման հայերեն խմբագրական ամփոփումը դեռ պատրաստ չէ։ Բացիր սկզբնաղբյուրը՝ մանրամասները տեսնելու համար։'};
+const article=document.createElement('article');article.style.cssText='padding:14px 0;border-bottom:1px solid #7775';
+const h=document.createElement('h3');h.textContent=data.heading;h.style.margin='0 0 6px';
+const p=document.createElement('p');p.textContent=data.summary;p.style.margin='0 0 7px';
+const meta=document.createElement('small');meta.textContent=n.source+' · '+n.date+' · ';
+const a=document.createElement('a');a.href=n.url;a.textContent=n.kind==='analysis'?'Կարդալ հայերեն ամբողջ ամփոփումը':'Կարդալ սկզբնաղբյուրը';a.target='_blank';a.rel='noopener noreferrer';
+meta.append(a);article.append(h,p,meta);root.append(article);
+}
+}).catch(()=>document.getElementById('newsStatus').textContent='Նորությունները հասանելի չեն։');
+</script>
 <section id="start" class="launchpad" aria-label="Արագ մեկնարկ">
   <h2>Ընտրիր՝ ինչ ես ուզում անել</h2>
   <p>Ամեն ինչ աշխատում է կոճակներով։ Սկզբում կարող ես պարզապես նայել, հետո փոխել թվերն ու կատարել փորձերը։</p>
