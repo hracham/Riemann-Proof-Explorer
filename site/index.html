@@ -235,7 +235,13 @@ header{position:sticky;top:0;z-index:10;box-shadow:0 6px 22px #050d1955}nav stro
 #proof .proof-math{overflow-x:auto;max-width:100%;background:#0b1929;border-left:3px solid var(--blue);padding:8px 10px;border-radius:7px}
 #proof .arrow{font-size:23px;line-height:1;padding:4px}
 #codePreview[hidden]{display:none!important}
-#codePreview{margin-top:20px;border-top:1px solid var(--line);padding-top:10px}
+#codePreview{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;max-width:100%;min-width:0}
+#proof .proof-code-header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#proof .proof-code-header h3{margin:0}
+#proof .proof-code-close{font-size:25px;line-height:1;min-width:40px;min-height:40px;padding:4px 10px;flex-shrink:0}
+#proof .proof-step .code{max-width:100%;max-height:360px;overflow:auto;white-space:pre}
+#proof .proof-step .code:focus-visible{outline:2px solid var(--blue)}
+#proof .proof-step > button[aria-expanded="true"]{border-color:var(--mint)}
 </style></head><body><header><nav><strong>RH / LAB</strong><div><a href="#prime">Փորձեր</a><a href="#zeros">Զրոներ</a><a href="#proof">Ապացույց</a><a href="#verify">Ստուգում</a></div></nav></header><main><section class="hero"><div class="eyebrow">ԲԱՑ ՄԱԹԵՄԱՏԻԿԱԿԱՆ ԼԱԲՈՐԱՏՈՐԻԱ</div><h1>Ռիմանի վարկած.<br>պարզ թվերից մինչև ապացույց</h1><p>Ուսումնասիրիր Լևենտ Ալփոգեի՝ Claude-ի մասնակցությամբ մշակված և Lean-ով ձևակերպված ապացույցը։ Փորձարկիր պարզ թվերի բաշխումն ու զետայի զրոները, այնուհետև ցանկության դեպքում դիտիր ստուգելի կոդը։</p><div class="intro-cta"><a class="action-button" href="#start">▶ Բացել գործիքները</a><a class="action-button ghost" href="#prime">👁 Նախ տեսնել գրաֆիկները</a></div><div class="links"><a href="https://github.com/leanprover-community/riemann-hypothesis" target="_blank" rel="noopener">Lean համայնքի պահոց</a><a href="https://www.claymath.org/millennium/riemann-hypothesis/" target="_blank" rel="noopener">Clay-ի պաշտոնական կարգավիճակ</a></div>
 </section><section class="card full" id="news" aria-labelledby="newsHeading">
 <h2 id="newsHeading">Ռիմանի հիպոթեզի նորություններ և գիտական քննարկումներ</h2>
@@ -365,17 +371,17 @@ if(!all.length)status.textContent='Նորությունները ժամանակա
 <article class="step proof-step">
 <span class="proof-ordinal">ՔԱՅԼ 6 / 6 · Վերջնական թեորեմ</span>
 <h3>Զրոների համաչափությունից՝ Ռիմանի հիպոթեզ</h3>
-<p><strong>Եզրակացությունը.</strong> \(L\)-ֆունկցիաների ֆունկցիոնալ հավասարման համաչափությունը թույլ է տալիս բացառել զրոները նաև կրիտիկական ուղիղից ձախ՝ կրիտիկական շերտի ներսում։ Ուստի բոլոր ոչ տրիվիալ զրոների իրական մասը հավասար է \(1/2\)-ի․</p>
-<div class="proof-math">\[\zeta(\rho)=0,\quad 0<\operatorname{Re}(\rho)<1\quad\Longrightarrow\quad\operatorname{Re}(\rho)=\tfrac12.\]</div>
+<p><strong>Եզրակացությունը.</strong> \(L\)-ֆունկցիաների ֆունկցիոնալ հավասարման համաչափությունը թույլ է տալիս բացառել զրոները նաև կրիտիկական ուղիղից ձախ՝ կրիտիկական շերտի ներսում։ Ուստի, եթե \(\rho\)-ն զետա ֆունկցիայի ոչ տրիվիալ զրո է, ապա դրա իրական մասը հավասար է \(1/2\)-ի․</p>
+<div class="proof-math" aria-label="Ռիմանի հիպոթեզ. ցանկացած ոչ տրիվիալ զրոյի իրական մասը մեկ երկրորդ է">\[\boxed{\operatorname{Re}(\rho)=\frac{1}{2}}\]</div>
 <p class="proof-why">Սա <strong>Ռիմանի հիպոթեզի</strong> պնդումն է։ Դիրիխլեի \(L\)-ֆունկցիաների համար ստացվում է նաև դրա ընդհանրացված տարբերակը (GRH)։</p>
 <button type="button" class="secondary" data-index="5" aria-controls="codePreview" aria-expanded="false">Դիտել Lean կոդը</button>
 </article>
 </div>
-<div id="codePreview" hidden>
-<h3 style="margin-top:22px" id="codeTitle">Lean կոդի նախադիտում</h3>
-<p class="muted">Այս պատուհանը ցույց է տալիս GitHub-ի իրական ֆայլի հատվածը։ Կոդը կայքում չի գործարկվում։</p>
+<div id="codePreview" hidden role="region" aria-label="Ընտրված քայլի Lean կոդ">
+<div class="proof-code-header"><h3 id="codeTitle">Lean կոդի նախադիտում</h3><button id="hideSource" type="button" class="secondary proof-code-close" aria-label="Փակել Lean կոդը" title="Փակել կոդը">×</button></div>
+<p class="muted">Սա GitHub-ի իրական ֆայլի նախադիտումն է։ Կոդը կայքում չի գործարկվում։</p>
 <pre class="code" id="source" tabindex="0">Ընտրիր քայլերից մեկը։</pre>
-<p><a id="sourceLink" href="https://github.com/leanprover-community/riemann-hypothesis/blob/main/src/Main.lean" target="_blank" rel="noopener noreferrer">Բացել ամբողջական Lean ֆայլը GitHub-ում</a> · <button id="hideSource" type="button" class="secondary">Փակել կոդը</button></p>
+<p><a id="sourceLink" href="https://github.com/leanprover-community/riemann-hypothesis/blob/main/src/Main.lean" target="_blank" rel="noopener noreferrer">Ամբողջական ֆայլը GitHub-ում</a></p>
 </div>
 <p class="muted" style="margin-top:18px">Սա ապացույցի ընթերցման պարզեցված քարտեզն է, ոչ թե բոլոր լեմմաների լրիվ կախվածությունների գրաֆը։ Ճշգրիտ ձևակերպումներն ու նախադրյալները՝ <a href="https://github.com/leanprover-community/riemann-hypothesis/blob/main/src/Statements.lean" target="_blank" rel="noopener noreferrer">Statements.lean</a>-ում, իսկ կառուցվածքի մանրամասն ուղեցույցը՝ <a href="https://github.com/leanprover-community/riemann-hypothesis/blob/main/GUIDE.md" target="_blank" rel="noopener noreferrer">GUIDE.md</a>-ում։</p>
 </section><section id="verify" class="card full"><h2>04 / Իրական Lean ստուգում</h2><p>Ստուգման ավտոմատ սկրիպտը նախագծի փաթեթում է։ Այն ֆիքսված commit-ից վերցնում է աղբյուրը, կատարում build և տպում աքսիոմները։ Հանրային էջը միայն կարդում է արդեն կատարված ստուգման արդյունքը, չի գործարկում ծանր հաշվարկ յուրաքանչյուր այցելուի համար։</p><div class="hint">✅ Այստեղ կարող ես տեսնել ստուգման արդեն գրանցված արդյունքը։ Ամբողջական Lean build-ը ծանր գործընթաց է և այստեղ մեկ կոճակով չի կատարվում։</div><div class="controls"><button id="refresh">↻ Թարմացնել ցուցադրվող արդյունքը</button><a href="https://github.com/leanprover-community/riemann-hypothesis/actions" target="_blank" rel="noopener">Պաշտոնական GitHub Actions ↗</a></div><pre class="code" id="status">Ստուգման տեղային արձանագրություն դեռ չի բեռնվել։</pre><p><a href="verification.log" id="logLink" hidden>Բացել ստուգման լոգը</a></p><div class="formula">Build ≠ անկախ Comparator ստուգում ≠ պաշտոնական ճանաչում</div><p>Հաջող build-ն ու աքսիոմների տպումը կարևոր են, բայց այս գործիքը ինքնուրույն չի գործարկում Comparator-ի անկախ միջուկները։ Նրանց արձանագրությունները՝ պաշտոնական պահոցում։</p><pre class="code">./verify.sh</pre><small>Գործարկել Linux/Ubuntu-ում՝ elan, git, Python և curl տեղադրելուց հետո։ Սերվերի տեղադրման հրահանգները README.md-ում են։</small></section></div><footer>Ռիմանի վարկածի ուսումնասիրություն · հանրային ուսումնական գործիք · ոչ պաշտոնական վավերացում</footer></main><button type="button" id="backtop" class="backtop" title="Վերադառնալ սկզբին">↑ Վերև</button><script>
@@ -390,12 +396,25 @@ const repo='leanprover-community/riemann-hypothesis',api='https://api.github.com
 ['Ռիմանի և ընդհանրացված հիպոթեզների վերջնական պնդումներ','src/Main.lean']
 ];
 let request=0;
-async function source(i){
- const id=++request,[n,p]=steps[i];
- $('codePreview').hidden=false;
- $('steps').querySelectorAll('button[data-index]').forEach(b=>b.setAttribute('aria-expanded',String(Number(b.dataset.index)===i)));
- $('codeTitle').textContent=n;
+const preview=$('codePreview');
+const stepButtons=Array.from($('steps').querySelectorAll('button[data-index]'));
+function closeSource(restoreFocus=false){
+ ++request;
+ const button=selected===null?null:stepButtons.find(b=>Number(b.dataset.index)===selected);
+ preview.hidden=true;
+ stepButtons.forEach(b=>b.setAttribute('aria-expanded','false'));
+ selected=null;
+ if(restoreFocus&&button)button.focus({preventScroll:true});
+}
+async function loadSource(i){
+ const id=++request,[n,p]=steps[i],button=stepButtons.find(b=>Number(b.dataset.index)===i);
+ if(!button)return;
+ // Move the ONE preview directly below the clicked button, INSIDE its proof step.
+ button.closest('.proof-step').appendChild(preview);
+ preview.hidden=false;
+ stepButtons.forEach(b=>b.setAttribute('aria-expanded',String(b===button)));
  selected=i;
+ $('codeTitle').textContent=n;
  $('sourceLink').href=base()+p;
  $('source').textContent='Բեռնվում է GitHub-ից…';
  try{
@@ -407,16 +426,13 @@ async function source(i){
   if(id===request)$('source').textContent='Աղբյուրը չի բեռնվել։ Օգտագործիր GitHub-ի ուղղակի հղումը։';
  }
 }
-$('steps').querySelectorAll('button[data-index]').forEach(b=>b.onclick=()=>{
- source(Number(b.dataset.index));
- $('codePreview').scrollIntoView({behavior:'smooth',block:'nearest'});
+stepButtons.forEach(button=>button.onclick=()=>{
+ const i=Number(button.dataset.index);
+ if(selected===i&&!preview.hidden){closeSource(true);return;}
+ loadSource(i);
 });
-$('hideSource').onclick=()=>{
- ++request;
- $('codePreview').hidden=true;
- $('steps').querySelectorAll('button[data-index]').forEach(b=>b.setAttribute('aria-expanded','false'));
-};
-async function status(){try{const r=await fetch('verification.json',{cache:'no-store'});if(!r.ok)throw Error(r.status);const v=await r.json();$('status').textContent=JSON.stringify(v,null,2);$('logLink').hidden=!v.log;}catch(e){$('status').textContent='Տեղային ստուգման արձանագրություն չկա կամ կայքը բացված է file:// ռեժիմում։ Սա չի նշանակում, որ ապացույցն անցել կամ չի անցել ստուգումը։';$('logLink').hidden=true}}$('refresh').onclick=status;let onlineBusy=false;const checked=()=>new Date().toLocaleString('hy-AM');async function github(path){const r=await fetch(api+path,{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}async function online(){if(onlineBusy)return;onlineBusy=true;$('onlineRefresh').disabled=true;try{const c=await github('/commits/main');if(!/^[a-f0-9]{40}$/.test(c.sha))throw Error('Invalid commit');const old=revision;revision=c.sha;$('onlineStatus').textContent='GitHub-ի ընթացիկ commit-ը հաջողությամբ բեռնվել է։';$('commitInfo').textContent='Commit՝ '+c.sha.slice(0,12)+' · '+(c.commit?.committer?.date||'ամսաթիվը հասանելի չէ')+' · '+String(c.commit?.message||'').split('\n')[0];if(selected!==null)$('sourceLink').href=base()+steps[selected][1];if(selected!==null&&old!==revision)source(selected);try{const a=await github('/actions/runs?branch=main&per_page=1');const w=a.workflow_runs?.[0];$('workflowInfo').textContent=w?'Վերջին workflow՝ '+w.name+' · '+w.status+(w.conclusion?' / '+w.conclusion:'')+' · commit '+String(w.head_sha||'').slice(0,12)+(w.head_sha===revision?' (ընթացիկ commit)':' (այլ commit)')+' · '+w.updated_at:'Workflow-ի տվյալներ չեն գտնվել։';}catch(e){$('workflowInfo').textContent='Workflow-ի տվյալները հասանելի չեն։ Օգտվիր պաշտոնական Actions հղումից։';}}catch(e){$('onlineStatus').textContent='GitHub-ի տվյալները հիմա հասանելի չեն ('+e.message+')։ Վերջին հաջող ստացված տվյալները, եթե կան, կարող են հին լինել։';}finally{$('checkedAt').textContent='Վերջին հարցում՝ '+checked();onlineBusy=false;$('onlineRefresh').disabled=false;}}$('onlineRefresh').onclick=online;run();zeros();growth();status();online();setInterval(online,300000);setInterval(status,60000);
+$('hideSource').onclick=()=>closeSource(true);
+async function status(){try{const r=await fetch('verification.json',{cache:'no-store'});if(!r.ok)throw Error(r.status);const v=await r.json();$('status').textContent=JSON.stringify(v,null,2);$('logLink').hidden=!v.log;}catch(e){$('status').textContent='Տեղային ստուգման արձանագրություն չկա կամ կայքը բացված է file:// ռեժիմում։ Սա չի նշանակում, որ ապացույցն անցել կամ չի անցել ստուգումը։';$('logLink').hidden=true}}$('refresh').onclick=status;let onlineBusy=false;const checked=()=>new Date().toLocaleString('hy-AM');async function github(path){const r=await fetch(api+path,{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}async function online(){if(onlineBusy)return;onlineBusy=true;$('onlineRefresh').disabled=true;try{const c=await github('/commits/main');if(!/^[a-f0-9]{40}$/.test(c.sha))throw Error('Invalid commit');const old=revision;revision=c.sha;$('onlineStatus').textContent='GitHub-ի ընթացիկ commit-ը հաջողությամբ բեռնվել է։';$('commitInfo').textContent='Commit՝ '+c.sha.slice(0,12)+' · '+(c.commit?.committer?.date||'ամսաթիվը հասանելի չէ')+' · '+String(c.commit?.message||'').split('\n')[0];if(selected!==null)$('sourceLink').href=base()+steps[selected][1];if(selected!==null&&old!==revision)loadSource(selected);try{const a=await github('/actions/runs?branch=main&per_page=1');const w=a.workflow_runs?.[0];$('workflowInfo').textContent=w?'Վերջին workflow՝ '+w.name+' · '+w.status+(w.conclusion?' / '+w.conclusion:'')+' · commit '+String(w.head_sha||'').slice(0,12)+(w.head_sha===revision?' (ընթացիկ commit)':' (այլ commit)')+' · '+w.updated_at:'Workflow-ի տվյալներ չեն գտնվել։';}catch(e){$('workflowInfo').textContent='Workflow-ի տվյալները հասանելի չեն։ Օգտվիր պաշտոնական Actions հղումից։';}}catch(e){$('onlineStatus').textContent='GitHub-ի տվյալները հիմա հասանելի չեն ('+e.message+')։ Վերջին հաջող ստացված տվյալները, եթե կան, կարող են հին լինել։';}finally{$('checkedAt').textContent='Վերջին հարցում՝ '+checked();onlineBusy=false;$('onlineRefresh').disabled=false;}}$('onlineRefresh').onclick=online;run();zeros();growth();status();online();setInterval(online,300000);setInterval(status,60000);
 
 // Friendly one-click navigation and presets; preserves all original experiments.
 function navigateTo(id){const target=document.getElementById(id);if(!target)return;target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});if(id==='prime')setTimeout(()=>$('n').focus({preventScroll:true}),400)}
