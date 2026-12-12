@@ -22,4 +22,12 @@ for name,url in feeds.items():
  print(f'{name}: {status[name]}')
 if not any(v == 'ok' for v in status.values()):
  raise SystemExit('All feeds unavailable; preserving existing archive')
+editorial_url='https://hracham.github.io/Riemann-Proof-Explorer/updates.html'
+items[editorial_url]={
+ 'title':'Հայերեն ամփոփում․ ի՞նչ է կատարվում Ռիմանի հիպոթեզի հնարավոր ապացույցի շուրջ',
+ 'url':editorial_url,
+ 'source':'Riemann Lab · խմբագրական',
+ 'date':'2026-12-12',
+ 'kind':'analysis'
+}
 p.write_text(json.dumps({'checked':datetime.now(timezone.utc).isoformat(),'sources':status,'items':list(items.values())},ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
