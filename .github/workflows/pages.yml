@@ -23,10 +23,12 @@ jobs:
       - name: Collect and validate public news feeds
         continue-on-error: true
         run: python update_news.py
+      - name: Generate concise Armenian conclusion from reviewed sources
+        run: python build_news_summary.py
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/news.json
+          git add site/news.json site/summary.json
           git diff --cached --quiet || (git commit -m 'Update news archive' && git push)
       - uses: actions/upload-pages-artifact@v3
         with:
