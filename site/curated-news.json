@@ -9,7 +9,11 @@
       "category": "Գիտական լրատվություն",
       "title": "Ռիմանի հիպոթեզից հետո՝ նոր հայտարարություններ այլ խնդիրների մասին",
       "summary": "Դեկտեմբերի 11-ի նյութում Quanta-ն անդրադառնում է Ալփոգեի՝ դեկտեմբերի 7-ին արված նոր հայտարարություններին, այդ թվում՝ abc վարկածի հնարավոր լուծմանը։ Հոդվածի հրապարակման պահին այդ արդյունքների ամբողջական ապացույցները հասանելի չէին։ Դրանք առանձին պնդումներ են և չեն փոխում Ռիմանի հիպոթեզի ստուգման կարգավիճակը։",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source_en": "Quanta Magazine",
+      "category_en": "Science news",
+      "title_en": "After the Riemann hypothesis: new claims about other problems",
+      "summary_en": "On December 11, Quanta reported on Alpöge's December 7 announcements, including a possible solution to the abc conjecture. Complete proofs of those results were not available when the article appeared. These are separate claims and do not change the verification status of the Riemann hypothesis."
     },
     {
       "date": "2026-12-09",
@@ -17,7 +21,11 @@
       "category": "Ապացույցի մարդկային բացատրություն",
       "title": "Ռուբինշտեյնը շարունակում է Lean ապացույցը վերածել ընթեռնելի մաթեմատիկայի",
       "summary": "Ռուբինշտեյնի էջում հասանելի են և՛ կրճատված ապացույցի 15-քայլանոց ուղեցույցը, և՛ սկզբնական տարբերակի 265-էջանոց աշխատանքային մեկնաբանությունը, որը վերանայվել է դեկտեմբերի 9-ին։ Բացատրված են հիմնական գաղափարներն ու կապերը, սակայն մի շարք առանցքային պնդումների հիմնավորումները դեռ մնում են Lean-ի ապացույցում։ Հետևաբար մարդկային ամբողջական շարադրանքը դեռ ընթացքի մեջ է։",
-      "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/"
+      "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "source_en": "Michael Rubinstein · University of Waterloo",
+      "category_en": "Human-readable exposition",
+      "title_en": "Rubinstein continues to turn the Lean proof into readable mathematics",
+      "summary_en": "Rubinstein's website provides a 15-step guide to the shortened proof and a 265-page working commentary on the original version, revised December 9. The main ideas and connections are explained, but several key arguments still refer to the Lean proof. A complete human-readable exposition remains in progress."
     },
     {
       "date": "2026-12-04",
@@ -25,7 +33,11 @@
       "category": "Պաշտոնական արձագանք",
       "title": "Clay-ը կարևորում է ֆորմալ ապացույցը, բայց մրցանակ դեռ չի շնորհել",
       "summary": "Դեկտեմբերի 4-ին Clay Mathematics Institute-ը Ալփոգեի հայտարարությունն անվանել է պատմական նշանակության զարգացում։ Միաժամանակ ընդգծել է, որ ապացույցի խորը մարդկային ըմբռնումն ու գնահատումը երկարատև գործընթաց են։ Սա մրցանակի շնորհման հայտարարություն չէ։",
-      "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+      "source_en": "Clay Mathematics Institute",
+      "category_en": "Official response",
+      "title_en": "Clay emphasizes the formal proof, but has not awarded the prize",
+      "summary_en": "On December 4, the Clay Mathematics Institute described Alpöge's announcement as a historically significant development. It also emphasized that deep human understanding and assessment of the proof are lengthy processes. This was not an announcement of a prize award."
     },
     {
       "date": "2026-11-27",
@@ -33,7 +45,11 @@
       "category": "Անկախ տեխնիկական ստուգում",
       "title": "Սադերլենդը հրապարակել է Lean ապացույցի անկախ ստուգման արդյունքները",
       "summary": "Էնդրյու Սադերլենդը վերագործարկել է ապացույցի ստուգումները և հրապարակել դրանց արձանագրությունները։ Նրա հաշվետվությամբ՝ կոդը հավաքվում է, իսկ տարբեր ստուգիչներ ընդունում են ներկայացված ֆորմալ ապացույցը և հաստատում պնդումների համապատասխանությունը։ Սա հաստատում է ֆորմալ ստուգման արդյունքը, բայց չի փոխարինում մաթեմատիկական գաղափարների մարդկային վերանայմանը։",
-      "url": "https://math.mit.edu/~drew/grh/"
+      "url": "https://math.mit.edu/~drew/grh/",
+      "source_en": "Andrew Sutherland · MIT",
+      "category_en": "Independent technical verification",
+      "title_en": "Sutherland publishes independent verification results",
+      "summary_en": "Andrew Sutherland reran the proof checks and published verification records. According to his report, the code builds and different checkers accept the formal proof and confirm that the statements match. This supports formal verification but does not replace human review of the mathematical ideas."
     },
     {
       "date": "2026-11-25",
@@ -41,7 +57,11 @@
       "category": "Ֆորմալ ապացույցի զարգացում",
       "title": "Հրապարակվել է զգալիորեն կրճատված Lean ապացույց",
       "summary": "Լյուք Սեռնաուն գործընկերների և Claude-ի մասնակցությամբ ներկայացրել է նույն հիմնական պնդումներն ապացուցող ավելի կարճ Lean նախագիծ։ Կրճատված տարբերակը հեշտացնում է կոդի ուսումնասիրությունն ու անկախ ստուգումը։ Այն ինքնուրույն մարդկային լեզվով պատրաստված ապացույց չէ։",
-      "url": "https://github.com/lsernau/grh-lean"
+      "url": "https://github.com/lsernau/grh-lean",
+      "source_en": "Luke Sernau · GitHub",
+      "category_en": "Formal proof development",
+      "title_en": "A substantially shorter Lean proof is published",
+      "summary_en": "Luke Sernau, with collaborators and Claude, presented a shorter Lean project proving the same main statements. The shorter version makes code inspection and independent verification easier. It is not a separate proof written in ordinary mathematical language."
     },
     {
       "date": "2026-11-24",
@@ -49,7 +69,11 @@
       "category": "Համատեղ գիտական ուսումնասիրություն",
       "title": "Մաթեմատիկոսները նախաձեռնել են ապացույցի համատեղ ուսումնասիրություն",
       "summary": "Տաոյի բլոգում Անուրագ Սահայը, Ուիլ Սավինը և Լիոր Սիլբերմանը ներկայացրել են համատեղ աշխատանքի առաջարկ։ Նպատակն է հասկանալ Lean կոդում կիրառված մաթեմատիկական գաղափարները և ստեղծել գիտական հանրությանը հասկանալի շարադրանք։ Հրապարակումը չի նշանակում, որ Տաոն արդեն ավարտել է ապացույցի անկախ ստուգումը։",
-      "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
+      "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/",
+      "source_en": "Terence Tao's blog · G.R.H. Polymath",
+      "category_en": "Collaborative research",
+      "title_en": "Mathematicians initiate a collaborative study of the proof",
+      "summary_en": "Anurag Sahay, Will Sawin and Lior Silberman proposed a collaborative effort on Tao's blog. The aim is to understand the mathematical ideas in the Lean code and develop an exposition accessible to the mathematical community. The announcement does not mean Tao has completed an independent verification."
     },
     {
       "date": "2026-11-23",
@@ -57,7 +81,11 @@
       "category": "Մաթեմատիկոսների գնահատականներ",
       "title": "Մեյնարդը հույս է հայտնում, Գրանվիլը՝ քննադատում ներկայացման ձևը",
       "summary": "Nature-ի՝ նոյեմբերի 23-ին թարմացված նյութում Ջեյմս Մեյնարդը կարծիք է հայտնում, որ ապացույցը, հավանաբար, ճիշտ դուրս կգա։ Էնդրյու Գրանվիլը քննադատում է սկզբնական կարճ գրառման անհստակ շարադրանքը։ Այս գնահատականները վերաբերում են հրապարակման ընկալմանն ու ստուգման անհրաժեշտությանը, ոչ թե նոր պաշտոնական վճռին։",
-      "url": "https://www.nature.com/articles/d41586-026-03812-7"
+      "url": "https://www.nature.com/articles/d41586-026-03812-7",
+      "source_en": "Nature · James Maynard and Andrew Granville",
+      "category_en": "Mathematicians' assessments",
+      "title_en": "Maynard expresses optimism; Granville criticizes the presentation",
+      "summary_en": "In Nature's article updated November 23, James Maynard expressed the view that the proof would probably turn out to be correct. Andrew Granville criticized the unclear presentation of the original short note. These assessments concern the reception of the announcement and the need for verification, not a new official decision."
     },
     {
       "date": "2026-11-21",
@@ -65,7 +93,11 @@
       "category": "Պաշտոնական ֆորմալ ստուգում",
       "title": "Lean/Mathlib-ի թիմերը հաստատել են ձևակերպումն ու ապացույցի վավերությունը",
       "summary": "Նոյեմբերի 21-ի համատեղ հայտարարությամբ Lean FRO-ն և Mathlib Initiative-ը հավաստել են, որ կոդը ապացուցում է հենց Ռիմանի հիպոթեզի համապատասխան պնդումը։ Ստուգումները ներառել են տարբեր անկախ ստուգիչներ՝ անթույլատրելի հավելյալ ենթադրությունները բացառելու նպատակով։ Սա ֆորմալ ապացույցի վճռորոշ հաստատում է, սակայն առանձին է Clay-ի մրցանակի ընթացակարգից։",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "source_en": "Lean FRO and Mathlib Initiative",
+      "category_en": "Official formal verification",
+      "title_en": "Lean and Mathlib teams confirm the statement and validity of the proof",
+      "summary_en": "In their joint November 21 announcement, Lean FRO and the Mathlib Initiative confirmed that the code proves the corresponding statement of the Riemann hypothesis. Checks included independent verifiers to rule out inadmissible additional assumptions. This is a significant formal confirmation, separate from Clay's prize procedure."
     },
     {
       "date": "2026-11-20",
@@ -73,7 +105,11 @@
       "category": "Սկզբնական հայտարարություն",
       "title": "Ալփոգեն հայտարարել է Claude-ի օգնությամբ ստացված ապացույցի մասին",
       "summary": "Նոյեմբերի 20-ին Լևենտ Ալփոգեն հրապարակել է գրառում և Lean կոդ, որոնցով ներկայացրել է Ռիմանի հիպոթեզի և Դիրիխլեի L-ֆունկցիաների համար դրա ընդհանրացման ապացույցի պնդումը։ Հետագա տեխնիկական ստուգումներն ու մարդկային բացատրության աշխատանքները սկսվել են այս հրապարակումից։",
-      "url": "https://alpo.ge/remark.pdf"
+      "url": "https://alpo.ge/remark.pdf",
+      "source_en": "Levent Alpöge",
+      "category_en": "Initial announcement",
+      "title_en": "Alpöge announces a proof developed with Claude",
+      "summary_en": "On November 20, Levent Alpöge published a note and Lean code presenting a claimed proof of the Riemann hypothesis and its generalization to Dirichlet L-functions. Subsequent technical verification and work on human-readable explanations began from this publication."
     },
     {
       "date": "2026-11-20",
@@ -81,7 +117,11 @@
       "category": "Բաց կոդ և համատեղ ուսումնասիրություն",
       "title": "Lean համայնքի պահոցում հետևելի է ապացույցի տեխնիկական ուսումնասիրությունը",
       "summary": "Համայնքի բաց պահոցը հնարավորություն է տալիս հետևել ֆորմալ ապացույցին, դրա ստուգման ենթակառուցվածքին և հետագա մշակմանը։ Կոդի փոփոխությունները միշտ չէ, որ նշանակում են մաթեմատիկական նոր բացահայտում։",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis"
+      "url": "https://github.com/leanprover-community/riemann-hypothesis",
+      "source_en": "Lean community · GitHub",
+      "category_en": "Open source and collaborative research",
+      "title_en": "The Lean community repository tracks technical work on the proof",
+      "summary_en": "The open community repository provides a way to follow the formal proof, its verification infrastructure and subsequent development. Changes to code do not necessarily constitute new mathematical discoveries."
     }
   ]
 }
