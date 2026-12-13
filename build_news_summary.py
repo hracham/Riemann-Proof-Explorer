@@ -144,27 +144,35 @@ if "</body>" not in html or not (SITE / "glossary.js").is_file():
     raise SystemExit("Missing glossary module or closing body tag")
 html = html.replace("</body>", tag + "</body>", 1)
 
-# Keep technical controls intact, but place them inside an optional details panel.
+
+# Present public verification facts and reproducible upstream instructions.
 verification_public_intro = "<h2>04 / Ապացույցի համակարգչային ստուգումը</h2>\n<p><strong>Ի՞նչ է Lean-ը։</strong> Մաթեմատիկական ապացույցների ստուգման համակարգ է։ Այն ստուգում է ոչ թե առանձին թվային օրինակներ, այլ ապացույցի տրամաբանական քայլերի ճշտությունը՝ ընդունված աքսիոմների և սահմանումների հիման վրա։</p>\n<p><strong>Ի՞նչ արդյունք է ստացվել։</strong> 2026 թ. նոյեմբերի 21-ին Lean FRO-ն և Mathlib Initiative-ը հաստատեցին, որ ստուգված պնդումը հենց Ռիմանի հիպոթեզն է, իսկ ֆորմալ ապացույցը վավեր է։ Այն ստուգվել է նաև մի քանի անկախ ստուգիչներով։ MIT-ի մաթեմատիկոս Էնդրյու Սադերլենդը հրապարակել է սկզբնական և կրճատված տարբերակների լրացուցիչ ստուգումների արդյունքները։</p>\n<p><strong>Արդյո՞ք հարցն ամբողջությամբ փակված է։</strong> Համակարգչային ստուգումը հաստատում է ֆորմալ ապացույցի ճշտությունը, սակայն դրա գաղափարների լիարժեք մարդկային ըմբռնումը դեռ շարունակվող աշխատանք է։ Քլեյի մաթեմատիկայի ինստիտուտը դեկտեմբերի 4-ին ընդգծել է արդյունքի պատմական նշանակությունը և մարդկային խիստ ըմբռնման անհրաժեշտությունը։ Մրցանակի շնորհումը առանձին ընթացակարգ է։</p>\n<p style=\"font-size:.9em\"><strong>Սկզբնաղբյուրներ՝</strong> <a href=\"https://leanprover-community.github.io/blog/posts/riemann-hypothesis/\" target=\"_blank\" rel=\"noopener noreferrer\">Lean-ի և Mathlib-ի հայտարարությունը</a> · <a href=\"https://math.mit.edu/~drew/grh/\" target=\"_blank\" rel=\"noopener noreferrer\">MIT-ի ստուգումները</a> · <a href=\"https://klein.mit.edu/~drew/shortgrh/\" target=\"_blank\" rel=\"noopener noreferrer\">Կրճատված ապացույցի ստուգումները</a> · <a href=\"https://www.claymath.org/news/millennium-prize-problems-update/\" target=\"_blank\" rel=\"noopener noreferrer\">Քլեյի ինստիտուտ</a>։</p>"
+verification_self_check = "<h3>Ինչպե՞ս ինքնուրույն ստուգել ապացույցը</h3>\n<p>Ապացույցի ամբողջ Lean կոդը հանրամատչելի է։ Ցանկացողը կարող է ստուգումը կատարել իր համակարգչում՝ առանց այս կայքից կախված լինելու։</p>\n<ol><li>Տեղադրել Git-ը և Lean-ի գործիքները՝ ըստ <a href=\"https://lean-lang.org/install/\" target=\"_blank\" rel=\"noopener noreferrer\">պաշտոնական տեղադրման հրահանգների</a>։</li><li>Տերմինալում ներբեռնել ապացույցի պահոցը և գործարկել հետևյալ հրամանները։</li></ol>\n<pre class=\"code\">git clone https://github.com/leanprover-community/riemann-hypothesis.git\ncd riemann-hypothesis\ngit rev-parse HEAD\nlake build</pre>\n<p><code>git rev-parse HEAD</code>-ը ցույց է տալիս ստուգվող տարբերակի նույնացուցիչը։ <code>lake build</code>-ը մշակում և ստուգում է Lean կոդը։ Ամբողջական կառուցումը կարող է պահանջել զգալի ժամանակ, հիշողություն և սկավառակի տարածք։</p>\n<p>Ավելի արագ սկսելու համար պաշտոնական README-ում առաջարկվում է նախ գործարկել <code>lake exe cache get</code> հրամանը (պահանջվում են Python 3.11+ և curl 7.71+)։ Սա ներբեռնում է պատրաստի կառուցման արդյունքները, ուստի ամբողջ ապացույցը զրոյից վերահաշվելուն համարժեք չէ։</p>\n<p><strong>Անկախ լրացուցիչ ստուգում.</strong> Նախագծի Comparator կարգավորումը նախատեսված է ստուգելու նաև պնդումների նույնականությունը, թույլատրելի աքսիոմները և ապացույցի ընդունումը Lean-ի միջուկի ու nanoda ստուգիչի կողմից։ Միայն <code>lake build</code> հրամանը Comparator-ի ամբողջական ստուգում չէ։ Պաշտոնական comparator.yml աշխատանքային հոսքը նույնպես միայն օժանդակ ֆայլերի կոմպիլացման ստուգում է, ոչ ամբողջ Comparator-ի արդյունք։</p>\n<p><a href=\"https://github.com/leanprover-community/riemann-hypothesis#theorem-statements\" target=\"_blank\" rel=\"noopener noreferrer\">Պաշտոնական հրահանգներ և Comparator-ի նկարագրություն</a> · <a href=\"https://github.com/leanprover-community/riemann-hypothesis/blob/main/comparator.json\" target=\"_blank\" rel=\"noopener noreferrer\">Comparator-ի կարգավորումը</a> · <a href=\"https://github.com/leanprover-community/riemann-hypothesis/blob/main/src/Main.lean\" target=\"_blank\" rel=\"noopener noreferrer\">Վերջնական թեորեմները</a></p>"
 def compact_verification(match):
-    section = match.group(0)
-    old_heading = '<h2>04 / Իրական Lean ստուգում</h2>'
-    if section.count(old_heading) != 1:
-        raise SystemExit("Unexpected verification heading")
-    start = section.index(old_heading)
-    technical = section[start + len(old_heading):-len('</section>')]
-    technical = technical.replace('<div class="formula">Build ≠ անկախ Comparator ստուգում ≠ պաշտոնական ճանաչում</div>', '<p><strong>Տեխնիկական տարբերակում.</strong> Ծրագրի հաջող կոմպիլացումը, անկախ ստուգիչների վավերացումը և մրցանակի շնորհումը տարբեր գործընթացներ են։</p>')
-    return section[:start] + verification_public_intro + '<details class="proof-more"><summary>Տեխնիկական մանրամասներ և ստուգման արձանագրություններ</summary><div class="proof-more-body">' + technical + '</div></details></section>'
+    return ('<section id="verify" class="card full">' + verification_public_intro
+            + '<details class="proof-more"><summary>Ինչպե՞ս ինքնուրույն ստուգել ապացույցը</summary>'
+            + '<div class="proof-more-body">' + verification_self_check + '</div></details></section>')
 
 html, verify_count = re.subn(r'<section id="verify" class="card full">.*?</section>', compact_verification, html, flags=re.S)
 if verify_count != 1:
     raise SystemExit("Missing verification section")
+# Remove references to the nonexistent local verification log without
+# interrupting the site's other scripts and interactive experiments.
+html, local_status_count = re.subn(
+    r"async function status\(\)\{try\{const r=await fetch\('verification\.json',\{cache:'no-store'\}\);.*?\$\('refresh'\)\.onclick=status;",
+    "", html, count=1, flags=re.S)
+if local_status_count != 1:
+    raise SystemExit("Missing obsolete local status handler")
+old_init = "run();zeros();growth();status();online();setInterval(online,300000);setInterval(status,60000);"
+new_init = "run();zeros();growth();online();setInterval(online,300000);"
+if html.count(old_init) != 1:
+    raise SystemExit("Unexpected verification initialization")
+html = html.replace(old_init, new_init, 1)
 html = html.replace('Դիտել ստուգումը</span>', 'Ապացույցի ստուգումը</span>')
 html = html.replace('Կարդա ստուգման արձանագրությունն ու պաշտոնական արդյունքները', 'Իմացիր՝ ինչ է հաստատվել համակարգչային ստուգմամբ')
-for control_id in ('refresh', 'status', 'logLink'):
-    if html.count('id="' + control_id + '"') != 1:
-        raise SystemExit("Missing or duplicate verification control: " + control_id)
-print("Verified compact verification section with preserved technical controls")
+if './verify.sh' in html or "fetch('verification.json'" in html or "$('refresh').onclick=status" in html:
+    raise SystemExit("Obsolete local verification reference remains")
+print("Verified independent upstream build instructions and removed unavailable local controls")
 
 index_path.write_text(html, encoding="utf-8")
 print("Prepared Armenian interactive glossary and proof exposition")
