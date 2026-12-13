@@ -1,0 +1,400 @@
+[
+  [
+    "Logarithmic index",
+    [
+      "logarithmic index"
+    ],
+    "For an ordinary lattice, this is the logarithm of its index. In this proof, for a generalized twisted lattice, the p-adic orders of determinants controlling integrality at each prime are bounded. These local losses are summed with logarithmic weights.",
+    "In the ordinary case, \\(\\log[L:L']=\\sum_p v_p([L:L'])\\log p\\). A similar weighted local estimate is used here."
+  ],
+  [
+    "Unitary group",
+    [
+      "unitary group"
+    ],
+    "The group of invertible linear maps preserving a Hermitian form. Here the group is defined on a Hermitian space over a number field.",
+    "For an ordinary complex space, \\(U(n)=\\{A\\in GL_n(\\mathbb C):A^*A=I\\}\\)."
+  ],
+  [
+    "Target space of automorphic forms",
+    [
+      "target space of automorphic forms",
+      "target space"
+    ],
+    "The special finite-dimensional complex vector space D.targetForms in the proof. It consists of automorphic forms on the unitary group U(Y₀) with selected parameters and additional arithmetic conditions.",
+    "If V is this space, \\(\\dim_{\\mathbb C}V=D.\\mathrm{targetDim}\\). Theorem B gives \\(\\dim W\\ge(1-4/b^2)\\dim V\\)."
+  ],
+  [
+    "Automorphic form",
+    [
+      "automorphic forms",
+      "automorphic form"
+    ],
+    "A function satisfying specified transformation laws under an arithmetic group and analytic conditions. Modular forms are a classical example.",
+    "For modular forms, for example, \\(f(z+1)=f(z)\\). This condition alone does not suffice."
+  ],
+  [
+    "Theta map",
+    [
+      "theta maps",
+      "theta map"
+    ],
+    "A construction passing from automorphic forms on one group to forms on another by integration against a theta kernel.",
+    "Schematically, \\(Tf(h)=\\int f(g)\\theta(g,h)\\,dg\\)."
+  ],
+  [
+    "Lattice index",
+    [
+      "lattice index",
+      "index of a lattice"
+    ],
+    "If L′ is a sublattice of L, the index is the number of cosets of L′ in L. For equal-rank lattices it equals the ratio of fundamental volumes.",
+    "\\([L:L']=|L/L'|\\). For example, \\([\\mathbb Z^2:2\\mathbb Z^2]=4\\)."
+  ],
+  [
+    "Arithmetic lattice",
+    [
+      "arithmetic lattices",
+      "arithmetic lattice",
+      "lattices",
+      "lattice"
+    ],
+    "Classically, the integer linear combinations of linearly independent vectors. In number theory the coefficients may also belong to a ring of integers.",
+    "\\(L=\\{mv_1+nv_2:m,n\\in\\mathbb Z\\}\\), e.g. the integer-coordinate points in the plane."
+  ],
+  [
+    "Lattice determinant",
+    [
+      "lattice determinant"
+    ],
+    "The determinant of a Euclidean lattice often means its fundamental volume. With the Gram determinant convention, the square of that volume is used.",
+    "For basis matrix B, the volume is \\(\\sqrt{\\det(B^TB)}\\)."
+  ],
+  [
+    "Linear span",
+    [
+      "linear span",
+      "span"
+    ],
+    "The set of all linear combinations of a family of vectors.",
+    "\\(\\operatorname{span}(v_1,\\ldots,v_n)=\\{\\sum_{j=1}^n a_jv_j\\}\\)."
+  ],
+  [
+    "Linear independence",
+    [
+      "linearly independent",
+      "linear independence"
+    ],
+    "Vectors are linearly independent if their linear combination can be zero only when every coefficient is zero.",
+    "\\(\\sum_{j=1}^n a_jv_j=0\\Rightarrow a_1=\\cdots=a_n=0\\)."
+  ],
+  [
+    "Norm",
+    [
+      "norms",
+      "norm"
+    ],
+    "A nonnegative, positive-definite, absolutely homogeneous function satisfying the triangle inequality.",
+    "\\(\\|v\\|_2=\\sqrt{v_1^2+\\cdots+v_n^2}\\) for real vectors."
+  ],
+  [
+    "Cauchy principal value",
+    [
+      "Cauchy principal value"
+    ],
+    "A value defined by a symmetric limiting process on both sides of a singularity. It may exist even if the ordinary improper integral diverges.",
+    "\\(\\operatorname{PV}\\int_0^x\\frac{dt}{\\ln t}=\\lim_{\\epsilon\\to0^+}(\\int_0^{1-\\epsilon}\\frac{dt}{\\ln t}+\\int_{1+\\epsilon}^x\\frac{dt}{\\ln t})\\), for x > 1."
+  ],
+  [
+    "Improper integral",
+    [
+      "improper integral"
+    ],
+    "An integral defined by a limit over an infinite interval or an integrand with a singularity. At an interior singularity both one-sided integrals must converge separately.",
+    "\\(\\int_1^\\infty t^{-2}dt=\\lim_{b\\to\\infty}\\int_1^b t^{-2}dt=1\\)."
+  ],
+  [
+    "Logarithmic integral",
+    [
+      "logarithmic integral"
+    ],
+    "A special function used to approximate the number of primes.",
+    "\\(\\operatorname{Li}(x)=\\operatorname{PV}\\int_0^x\\frac{dt}{\\ln t}\\), for x > 1."
+  ],
+  [
+    "Riemann zeta function",
+    [
+      "Riemann zeta function",
+      "zeta function"
+    ],
+    "A complex function defined by an absolutely convergent series for Re(s)>1 and extended meromorphically to the complex plane with a simple pole at s=1.",
+    "\\(\\zeta(s)=\\sum_{n=1}^\\infty n^{-s}\\), for Re(s)>1."
+  ],
+  [
+    "Euler product",
+    [
+      "Euler product"
+    ],
+    "An infinite product over all primes representing the zeta function. It rests on unique prime factorization.",
+    "\\(\\zeta(s)=\\prod_{p\\,\\mathrm{prime}}(1-p^{-s})^{-1}\\), for Re(s)>1."
+  ],
+  [
+    "Nontrivial zero",
+    [
+      "nontrivial zeros",
+      "nontrivial zero"
+    ],
+    "A zeta zero other than a negative even integer. Such zeros lie in the critical strip.",
+    "\\(\\zeta(\\rho)=0,\\quad 0<\\operatorname{Re}(\\rho)<1\\). Example: approximately \\(0.5+14.134725i\\)."
+  ],
+  [
+    "Critical strip",
+    [
+      "critical strip"
+    ],
+    "The open vertical strip containing every nontrivial zero of the zeta function.",
+    "\\(0<\\operatorname{Re}(s)<1\\)."
+  ],
+  [
+    "Critical line",
+    [
+      "critical line"
+    ],
+    "The vertical line of real part 1/2. RH states that every nontrivial zero lies on it.",
+    "\\(\\operatorname{Re}(s)=\\frac12\\)."
+  ],
+  [
+    "Chebyshev's explicit formula",
+    [
+      "explicit formula for Chebyshev’s function",
+      "Chebyshev's explicit formula"
+    ],
+    "A formula connecting Chebyshev's prime-power counting function with zeros of the zeta function.",
+    "\\(\\psi(x)=\\sum_{p^k\\le x}\\ln p\\). The explicit formula expresses this sum in terms of the zeros."
+  ],
+  [
+    "Sieve of Eratosthenes",
+    [
+      "sieve of Eratosthenes"
+    ],
+    "An algorithm for finding primes up to a given limit by successively removing multiples of each prime greater than itself.",
+    "Up to 10, the remaining primes are 2, 3, 5 and 7."
+  ],
+  [
+    "Dirichlet character",
+    [
+      "Dirichlet characters",
+      "Dirichlet character",
+      "principal character"
+    ],
+    "A multiplicative periodic function modulo q, vanishing on integers not coprime to q. The principal character equals 1 on the remaining integers.",
+    "\\(\\chi(ab)=\\chi(a)\\chi(b),\\quad\\chi(n+q)=\\chi(n)\\)."
+  ],
+  [
+    "Dirichlet L-function",
+    [
+      "Dirichlet L-functions",
+      "Dirichlet L-function"
+    ],
+    "A complex function associated with a Dirichlet character, generalizing the Dirichlet series of the zeta function.",
+    "\\(L(s,\\chi)=\\sum_{n=1}^\\infty\\frac{\\chi(n)}{n^s}\\), for Re(s)>1."
+  ],
+  [
+    "Functional equation",
+    [
+      "functional equation"
+    ],
+    "An equation relating function values at different arguments. For the completed zeta function it relates s and 1−s.",
+    "\\(\\xi(s)=\\xi(1-s)\\)."
+  ],
+  [
+    "Weighted sum",
+    [
+      "weighted sums",
+      "weighted sum"
+    ],
+    "A sum in which each term is multiplied by its corresponding weight.",
+    "\\(\\sum_{j=1}^n w_j a_j\\). This is a general example, not the special remainder in the proof."
+  ],
+  [
+    "Generalized Riemann hypothesis",
+    [
+      "generalized Riemann hypothesis",
+      "GRH"
+    ],
+    "The extension of RH to Dirichlet L-functions: every nontrivial zero has real part 1/2.",
+    "\\(\\operatorname{Re}(\\rho)=\\frac12\\) for all nontrivial zeros."
+  ],
+  [
+    "Axiom",
+    [
+      "axioms",
+      "axiom"
+    ],
+    "A starting statement accepted without proof within a given formal system.",
+    "For example, the axiom of choice in set theory."
+  ],
+  [
+    "Source space of automorphic forms",
+    [
+      "source space of automorphic forms",
+      "source space"
+    ],
+    "D.ramifiedSourceForms in Lean: a special subspace of automorphic forms on U(X₀), with conditions at selected primes. It is the domain of the Poincaré maps.",
+    "Here S is the source space and V the target space."
+  ],
+  [
+    "Normalized Poincaré map",
+    [
+      "normalized Poincaré maps",
+      "Poincaré maps",
+      "Poincaré map"
+    ],
+    "The linear map D.normalizedPoincare g from source forms to target forms, built from a Poincaré series, group action, projection and normalization factor.",
+    "\\(P_g:S\\to V\\). Theorem B estimates the dimension of the sum of several such images."
+  ],
+  [
+    "Integral form",
+    [
+      "integral forms",
+      "integral form"
+    ],
+    "Here integral means arithmetic integrality, not analyticity on the entire plane. The relevant coordinates satisfy integrality conditions at the selected p-adic places (D.integralRamified in Lean).",
+    "A typical example is a rational number satisfying \\(v_p(r)\\ge0\\) for every prime p."
+  ],
+  [
+    "Chain of theta maps",
+    [
+      "chain of theta maps",
+      "theta-map chain"
+    ],
+    "A composition Θϑ of theta maps, transferring a target form from Y₀ to the corresponding space on Yₘ. Θ₁ is the untwisted version.",
+    "Schematically, \\(\\Theta_1=T_m\\circ\\cdots\\circ T_1\\)."
+  ],
+  [
+    "Complex embeddings",
+    [
+      "complex conjugations",
+      "complex embeddings"
+    ],
+    "Here these are field automorphisms σ of ℂ, not just ordinary complex conjugation. Norm estimates are applied to the corresponding conjugates of arithmetic coordinates.",
+    "In Lean: σ : ℂ ≃+* ℂ."
+  ],
+  [
+    "Main quantity",
+    [
+      "main quantity",
+      "main term M"
+    ],
+    "M is D.mainAmount in Lean. It is mk times a direction size built from differences of estimates at infinite and finite places.",
+    "\\(M=mk\\sum_\\tau(s_\\infty(\\kappa(\\tau))-s_{\\rm fin}(\\kappa(\\tau),\\tau))\\). M is nonnegative and cancels in the main comparison."
+  ],
+  [
+    "Total remainder",
+    [
+      "total remainder"
+    ],
+    "R is D.totalRemainder in Lean, the sum of differences between weighted prime sums and their main term for selected infinite places.",
+    "\\(R=\\sum_{\\tau\\in\\Phi_a}(s_{\\rm fin}(a,\\tau)-s_{\\rm main})\\), where \\(s_{\\rm fin}(y,\\tau)=\\sum_{n\\le a}\\Lambda_K(n)(y/n-\\kappa(-n\\tau))_+\\)."
+  ],
+  [
+    "Infinite place of a number field",
+    [
+      "infinite places",
+      "infinite place"
+    ],
+    "An embedding of a number field into the real or complex numbers, identifying complex-conjugate embeddings. In the proof f counts these places.",
+    "ℚ has one infinite place, and ℚ(i) has one complex place."
+  ],
+  [
+    "Gram matrix",
+    [
+      "Gram matrices",
+      "Gram matrix"
+    ],
+    "A matrix of pairwise inner products of vectors. Its determinant is nonnegative.",
+    "\\(G_{ij}=\\langle u_i,u_j\\rangle\\). For linearly independent vectors it is positive definite."
+  ],
+  [
+    "Gram determinant",
+    [
+      "Gram determinants",
+      "Gram determinant"
+    ],
+    "The determinant of the Gram matrix, equal to the square of the associated volume. The proof uses a common upper bound on its logarithm.",
+    "\\(\\det G\\le\\prod_i\\|u_i\\|^2\\), by Hadamard's inequality."
+  ],
+  [
+    "Hadamard's inequality",
+    [
+      "Hadamard’s inequality",
+      "Hadamard's inequality"
+    ],
+    "The Gram determinant is at most the product of its diagonal entries, i.e. the product of squared vector norms.",
+    "\\(\\det(\\langle u_i,u_j\\rangle)\\le\\prod_i\\|u_i\\|^2\\). Equality holds for mutually orthogonal vectors."
+  ],
+  [
+    "Character twist",
+    [
+      "character twists",
+      "character twist"
+    ],
+    "A modification of an automorphic object or representation using a selected character. In the proof Θϑ depends on ϑ and the twists help control local integrality and determinants.",
+    "A simpler analogous example is \\(a_n\\mapsto\\chi(n)a_n\\)."
+  ],
+  [
+    "Arithmetic height",
+    [
+      "arithmetic heights",
+      "arithmetic height"
+    ],
+    "A measure of arithmetic complexity combining absolute values and p-adic information. The proof uses height bounds for families of numbers.",
+    "For coprime integers a,b, \\(h(a/b)=\\log\\max(|a|,|b|)\\). This is an example, not the full Lean definition."
+  ],
+  [
+    "Weighted prime-sum remainder",
+    [
+      "weighted prime-sum remainder",
+      "remainder of a weighted prime sum",
+      "prime-sum remainder"
+    ],
+    "R_q(x) is the special weighted sum minus its main logarithmic term and a constant. It is not π(x)−Li(x).",
+    "\\(R_q(x)=\\sum_{n\\le x}\\lambda(n)(1/n-1/x)-\\log(x)/\\varphi(q)-c_q\\)."
+  ],
+  [
+    "Euler's totient function",
+    [
+      "Euler’s totient function",
+      "Euler's totient function",
+      "totient function"
+    ],
+    "φ(q) counts integers from 1 through q that are coprime to q.",
+    "\\(\\varphi(12)=4\\): 1, 5, 7, 11."
+  ],
+  [
+    "Von Mangoldt function",
+    [
+      "von Mangoldt function"
+    ],
+    "Λ(n)=log p if n is a positive integer power of prime p, and 0 otherwise.",
+    "\\(\\Lambda(8)=\\log2,\\quad\\Lambda(12)=0\\)."
+  ],
+  [
+    "Legendre symbol",
+    [
+      "Legendre symbol",
+      "quadratic character"
+    ],
+    "For an odd prime d, (n/d) is 0 if d divides n, 1 if n is a nonzero quadratic residue modulo d, and −1 otherwise.",
+    "Modulo 7, 2 is a quadratic residue because 3²≡2; hence \\((2/7)=1\\)."
+  ],
+  [
+    "One-sided bound",
+    [
+      "one-sided bound",
+      "one-sided estimate"
+    ],
+    "An inequality bounding a quantity only from above or below, rather than bounding its absolute value.",
+    "\\(R(x)\\le Cx^{-1/2+\\varepsilon}\\) alone does not imply \\(|R(x)|\\le Cx^{-1/2+\\varepsilon}\\)."
+  ]
+]
