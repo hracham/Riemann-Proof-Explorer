@@ -1,0 +1,310 @@
+[
+  [
+    "Պարզ թվերի բաշխում, Ռիմանի զրոներ, Lean ապացույցի աղբյուրներ և վերարտադրելի ստուգում",
+    "Prime number distribution, zeta zeros, Lean proof sources and reproducible verification"
+  ],
+  [
+    "Ռիմանի վարկած — ինտերակտիվ լաբորատորիա",
+    "Riemann Hypothesis — Interactive Laboratory"
+  ],
+  [
+    "Բացահայտիր պարզ թվերի բաշխումը և Ալփոգե–Claude ապացույցի Lean ձևակերպումը։",
+    "Explore the distribution of primes and the Lean formalization of the Alpöge–Claude proof."
+  ],
+  [
+    "Կայքի գունային ռեժիմ",
+    "Color theme"
+  ],
+  [
+    "Արագ մեկնարկ",
+    "Quick start"
+  ],
+  [
+    "Li(x) հավասար է Կոշիի գլխավոր արժեքով զրոյից մինչև x ինտեգրալ dt բաժանած ln(t)",
+    "Li(x) equals the Cauchy principal value of the integral of dt/ln(t) from zero to x"
+  ],
+  [
+    "Ներբեռնել թվերը CSV ֆայլով",
+    "Download data as CSV"
+  ],
+  [
+    "Պատրաստի օրինակներ",
+    "Presets"
+  ],
+  [
+    "Պարզ թվերի և լոգարիթմական ինտեգրալի գրաֆիկ",
+    "Prime count and logarithmic integral graph"
+  ],
+  [
+    "Սխալի գրաֆիկ",
+    "Error graph"
+  ],
+  [
+    "Ռիմանի զետայի առաջին տասը զրոները",
+    "First ten zeros of the Riemann zeta function"
+  ],
+  [
+    "Ներդրման աճը",
+    "Growth of the contribution"
+  ],
+  [
+    "Ռիմանի հիպոթեզ. ցանկացած ոչ տրիվիալ զրոյի իրական մասը մեկ երկրորդ է",
+    "Riemann hypothesis: every nontrivial zero has real part one half"
+  ],
+  [
+    "Ընտրված քայլի Lean կոդ",
+    "Lean code for the selected step"
+  ],
+  [
+    "Փակել Lean կոդը",
+    "Close Lean code"
+  ],
+  [
+    "Փակել կոդը",
+    "Close code"
+  ],
+  [
+    "Վերադառնալ սկզբին",
+    "Back to top"
+  ],
+  [
+    "Ամսաթիվը չի հաստատվել",
+    "Date unconfirmed"
+  ],
+  [
+    "Ավտոմատ հայտնաբերված հրապարակում",
+    "Automatically discovered publication"
+  ],
+  [
+    "Հետազոտություն",
+    "Research"
+  ],
+  [
+    "Նոր հրապարակում",
+    "New publication"
+  ],
+  [
+    "Նոր հայտնաբերված հրապարակում. խմբագրական ամփոփումը դեռ պատրաստ չէ։ Մանրամասները կարելի է կարդալ սկզբնաղբյուրում։",
+    "Newly discovered publication. An editorial summary is not yet available. See the original source for details."
+  ],
+  [
+    "Սկզբնաղբյուր",
+    "Original source"
+  ],
+  [
+    "Կարդալ ամբողջական սկզբնաղբյուրը",
+    "Read the original source"
+  ],
+  [
+    "Լրացուցիչ հայտնաբերված հրապարակումներ",
+    "Additional discovered publications"
+  ],
+  [
+    "Այս նյութերը հայտնաբերվել են ավտոմատ ստուգմամբ և դեռ չունեն խմբագրական ստուգված ամփոփում։",
+    "These publications were discovered automatically and do not yet have a reviewed editorial summary."
+  ],
+  [
+    "Ստուգված հրապարակումներ՝ ",
+    "Reviewed publications: "
+  ],
+  [
+    " · Խմբագրական վերանայում՝ ",
+    " · Editorial review: "
+  ],
+  [
+    "անհայտ",
+    "unknown"
+  ],
+  [
+    " · Նորությունների ավտոմատ ստուգում՝ ",
+    " · Automated news check: "
+  ],
+  [
+    "Նորությունները ժամանակավորապես հասանելի չեն։",
+    "News is temporarily unavailable."
+  ],
+  [
+    "Մուտքագրիր 10–1,000,000 միջակայքի ամբողջ թիվ։",
+    "Enter an integer between 10 and 1,000,000."
+  ],
+  [
+    "x = ${fmt(n,0)} կետում բացարձակ սխալը ${fmt(Math.abs(l-c[n]))} է, պայմանական սահմանը՝ ${fmt(lim(n))}։",
+    "At x = ${fmt(n,0)}, the absolute error is ${fmt(Math.abs(l-c[n]))}; the conditional bound is ${fmt(lim(n))}."
+  ],
+  [
+    "Այս կետում սահմանը պահպանվում է։",
+    "The bound holds at this point."
+  ],
+  [
+    "Այս կետում սահմանը չի պահպանվում (ստուգել նաև թվային ճշտությունը)։",
+    "The bound fails at this point (check numerical precision)."
+  ],
+  [
+    "Schönfeld-ի այս գնահատականը կիրառվում է x ≥ 2657 դեպքում։",
+    "This Schönfeld estimate applies for x ≥ 2657."
+  ],
+  [
+    "Զրո ${i+1}",
+    "Zero ${i+1}"
+  ],
+  [
+    "Կարճ օժանդակ ձևեր (A և B)",
+    "Short auxiliary forms (A and B)"
+  ],
+  [
+    "Ստորին գնահատական (C)",
+    "Lower estimate (C)"
+  ],
+  [
+    "Հիմնական անհավասարություն",
+    "Main inequality"
+  ],
+  [
+    "Կշռված պարզ-թվային մնացորդի գնահատական",
+    "Weighted prime-sum remainder estimate"
+  ],
+  [
+    "Զրոների բացակայության չափանիշ",
+    "Zero-free criterion"
+  ],
+  [
+    "Ռիմանի և ընդհանրացված հիպոթեզների վերջնական պնդումներ",
+    "Final statements of RH and GRH"
+  ],
+  [
+    "Բեռնվում է GitHub-ից…",
+    "Loading from GitHub…"
+  ],
+  [
+    "ամբողջական ֆայլը՝ GitHub-ում",
+    "full file on GitHub"
+  ],
+  [
+    "Աղբյուրը չի բեռնվել։ Օգտագործիր GitHub-ի ուղղակի հղումը։",
+    "The source could not be loaded. Use the direct GitHub link."
+  ],
+  [
+    "GitHub-ի ընթացիկ commit-ը հաջողությամբ բեռնվել է։",
+    "The current GitHub commit was loaded successfully."
+  ],
+  [
+    "Commit՝ ",
+    "Commit: "
+  ],
+  [
+    "ամսաթիվը հասանելի չէ",
+    "date unavailable"
+  ],
+  [
+    "Վերջին workflow՝ ",
+    "Latest workflow: "
+  ],
+  [
+    " (ընթացիկ commit)",
+    " (current commit)"
+  ],
+  [
+    " (այլ commit)",
+    " (different commit)"
+  ],
+  [
+    "Workflow-ի տվյալներ չեն գտնվել։",
+    "No workflow data found."
+  ],
+  [
+    "Workflow-ի տվյալները հասանելի չեն։ Օգտվիր պաշտոնական Actions հղումից։",
+    "Workflow data is unavailable. Use the official Actions link."
+  ],
+  [
+    "GitHub-ի տվյալները հիմա հասանելի չեն (",
+    "GitHub data is currently unavailable ("
+  ],
+  [
+    ")։ Վերջին հաջող ստացված տվյալները, եթե կան, կարող են հին լինել։",
+    "). Previously retrieved data, if any, may be out of date."
+  ],
+  [
+    "Վերջին հարցում՝ ",
+    "Last checked: "
+  ],
+  [
+    "Մուտքագրիր 10-ից 1 000 000 միջակայքի ամբողջ թիվ։",
+    "Enter an integer between 10 and 1,000,000."
+  ],
+  [
+    "Մինչև ${x.toLocaleString('hy-AM')} կա ${real} պարզ թիվ։ Li(x)-ը գնահատում է ${forecast}, տարբերությունը՝ ${error}, հարաբերական սխալը՝ ${relative}։",
+    "There are ${real} primes up to ${x.toLocaleString('en-US')}. Li(x) estimates ${forecast}; the signed difference is ${error}, and the relative error is ${relative}."
+  ],
+  [
+    "Մոտավոր գնահատականը ",
+    "The approximation is "
+  ],
+  [
+    "մեծ է իրական քանակից",
+    "above the actual count by"
+  ],
+  [
+    "փոքր է իրական քանակից",
+    "below the actual count by"
+  ],
+  [
+    "-ով։",
+    "."
+  ],
+  [
+    "Ստորին սահման ≈ ",
+    "Lower bound ≈ "
+  ],
+  [
+    "Վերին սահման ≈ ",
+    "Upper bound ≈ "
+  ],
+  [
+    "Իրական քանակը գտնվում է երկու սահմանների միջև։",
+    "The actual count lies between the two bounds."
+  ],
+  [
+    "Թվային հաշվարկով իրական քանակը սահմաններից դուրս է։ Անհրաժեշտ է ճշգրիտ վերահաստատում։",
+    "The numerical count lies outside the bounds. A rigorous recheck is needed."
+  ],
+  [
+    "Բացարձակ սխալ ≈ ",
+    "Absolute error ≈ "
+  ],
+  [
+    "Այս կետում սխալը փոքր է վերին սահմանից։",
+    "At this point, the error is below the upper bound."
+  ],
+  [
+    "Այս կետում թվային հաշվարկով սահմանը չի պահպանվում։ Անհրաժեշտ է ճշգրիտ վերահաստատում։",
+    "The numerical result violates the bound at this point. A rigorous recheck is needed."
+  ],
+  [
+    "Ստորին և վերին սահմանները կիրառվում են x ≥ 2657 դեպքում։",
+    "The lower and upper bounds apply for x ≥ 2657."
+  ],
+  [
+    "Շյոնֆելդի սահմանը կիրառելի է միայն x ≥ 2657 դեպքում։",
+    "Schönfeld's bound applies only for x ≥ 2657."
+  ],
+  [
+    "hy-AM",
+    "en-US"
+  ],
+  [
+    "։",
+    "."
+  ],
+  [
+    "Փակել սահմանումը",
+    "Close definition"
+  ],
+  [
+    "Դիտել սահմանումը",
+    "View definition"
+  ],
+  [
+    "Կետագծով ընդգծված մասնագիտական տերմինների վրա սեղմելով՝ կարող ես կարդալ դրանց սահմանումն ու օրինակը։",
+    "Click a technical term with a dotted underline to read its definition and an example."
+  ]
+]
