@@ -67,14 +67,14 @@ def language_nav(s,english=False):
     label='Language' if english else 'Լեզու'
     nav='<label class="lab-language-control" for="lab-language-picker">'+label+' <select id="lab-language-picker" aria-label="'+label+'"><option value="hy" lang="hy"'+('' if english else ' selected')+'>Հայերեն</option><option value="en" lang="en"'+(' selected' if english else '')+'>English</option></select></label>'
     css='<style>.lab-language-control{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim);white-space:nowrap}.lab-language-control select{font:500 13px var(--reading-font);padding:7px 10px;min-height:36px;border:1px solid #50657d;border-radius:8px;background:#1b2d41;color:#edf4fc;cursor:pointer}[data-lab-theme="light"] .lab-language-control select{background:#f5f2eb;border-color:#b5c6d7;color:#223c54}@media(max-width:530px){.lab-language-control{margin-left:0}.lab-language-control select{font-size:12px;padding:5px 7px}}</style>'
-    script="""<script>(function(){var el=document.getElementById('lab-language-picker');if(!el)return;el.addEventListener('change',function(){var file=el.value==='en'?'en.html':'index.html';var url=new URL(file,location.href);url.hash=location.hash;location.assign(url.href);});})();</script>"""
+    script="""<script>(function(){var el=document.getElementById('lab-language-picker');if(!el)return;el.addEventListener('change',function(){var file=el.value==='en'?'index.html':'hy.html';var url=new URL(file,location.href);url.hash=location.hash;location.assign(url.href);});})();</script>"""
     return s.replace(marker,nav+marker,1).replace('</head>',css+'</head>',1).replace('</body>',script+'</body>',1)
 
 
 def language_metadata(s, english=False):
     """Give each static edition its own share metadata and handle explicit language URLs."""
     base='https://hracham.github.io/Riemann-Proof-Explorer/'
-    canonical=base+('en.html' if english else '')
+    canonical=base+('' if english else 'hy.html')
     title='Riemann Lab — Interactive Mathematical Laboratory' if english else 'Ռիմանի վարկած — ինտերակտիվ լաբորատորիա'
     description='Explore the Riemann Hypothesis through numerical experiments, accessible mathematical explanations, Lean source code and research updates.' if english else 'Պարզ թվերի բաշխում, Ռիմանի զրոներ, Lean ապացույցի աղբյուրներ և վերարտադրելի ստուգում'
     if english:
@@ -88,10 +88,10 @@ def language_metadata(s, english=False):
             return '<meta '+field+' content="'+html.escape(description,quote=True)+'">'
         return tag
     s=re.sub(r'<meta\b[^>]*>',meta,s)
-    tags='<link rel="canonical" href="'+canonical+'"><link rel="alternate" hreflang="hy" href="'+base+'"><link rel="alternate" hreflang="en" href="'+base+'en.html"><meta property="og:url" content="'+canonical+'"><meta property="og:type" content="website"><meta property="og:locale" content="'+('en_US' if english else 'hy_AM')+'">'
+    tags='<link rel="canonical" href="'+canonical+'"><link rel="alternate" hreflang="hy" href="'+base+'hy.html"><link rel="alternate" hreflang="en" href="'+base+'"><meta property="og:url" content="'+canonical+'"><meta property="og:type" content="website"><meta property="og:locale" content="'+('en_US' if english else 'hy_AM')+'">'
     current='en' if english else 'hy'
     # A query parameter is only an alias; use the real static English URL for social previews.
-    route="""<script>(function(){var url=new URL(location.href);var lang=url.searchParams.get('lang');if(lang!=='en'&&lang!=='hy')return;url.searchParams.delete('lang');if(lang!=='CURRENT'){var target=new URL(lang==='en'?'en.html':'index.html',url);target.search=url.search;target.hash=url.hash;location.replace(target.href);}else{history.replaceState(history.state,'',url.href);}})();</script>""".replace('CURRENT',current)
+    route="""<script>(function(){var url=new URL(location.href);var lang=url.searchParams.get('lang');if(lang!=='en'&&lang!=='hy')return;url.searchParams.delete('lang');if(lang!=='CURRENT'){var target=new URL(lang==='en'?'index.html':'hy.html',url);target.search=url.search;target.hash=url.hash;location.replace(target.href);}else{history.replaceState(history.state,'',url.href);}})();</script>""".replace('CURRENT',current)
     return s.replace('<head>','<head>'+route+tags,1)
 
 
@@ -131,5 +131,7 @@ def publish_bilingual(source):
         "In summary, the formal result and independent technical checks are important milestones. A complete human-readable explanation and assessment by the mathematical community remain central next steps."
     ]
     (SITE/'summary-en.json').write_text(json.dumps({'paragraphs':paragraphs},ensure_ascii=False,indent=2),encoding='utf-8')
-    (SITE/'en.html').write_text(language_metadata(language_nav(en,True),True),encoding='utf-8')
-    return language_metadata(language_nav(source))
+    english_page=language_metadata(language_nav(en,True),True)
+    (SITE/'en.html').write_text(english_page,encoding='utf-8')
+    (SITE/'hy.html').write_text(language_metadata(language_nav(source)),encoding='utf-8')
+    return english_page
