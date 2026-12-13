@@ -143,5 +143,28 @@ tag = '<script src="glossary.js?v=3"></script>'
 if "</body>" not in html or not (SITE / "glossary.js").is_file():
     raise SystemExit("Missing glossary module or closing body tag")
 html = html.replace("</body>", tag + "</body>", 1)
+
+# Keep technical controls intact, but place them inside an optional details panel.
+verification_public_intro = "<h2>04 / Ապացույցի համակարգչային ստուգումը</h2>\n<p><strong>Ի՞նչ է Lean-ը։</strong> Մաթեմատիկական ապացույցների ստուգման համակարգ է։ Այն ստուգում է ոչ թե առանձին թվային օրինակներ, այլ ապացույցի տրամաբանական քայլերի ճշտությունը՝ ընդունված աքսիոմների և սահմանումների հիման վրա։</p>\n<p><strong>Ի՞նչ արդյունք է ստացվել։</strong> 2026 թ. նոյեմբերի 21-ին Lean FRO-ն և Mathlib Initiative-ը հաստատեցին, որ ստուգված պնդումը հենց Ռիմանի հիպոթեզն է, իսկ ֆորմալ ապացույցը վավեր է։ Այն ստուգվել է նաև մի քանի անկախ ստուգիչներով։ MIT-ի մաթեմատիկոս Էնդրյու Սադերլենդը հրապարակել է սկզբնական և կրճատված տարբերակների լրացուցիչ ստուգումների արդյունքները։</p>\n<p><strong>Արդյո՞ք հարցն ամբողջությամբ փակված է։</strong> Համակարգչային ստուգումը հաստատում է ֆորմալ ապացույցի ճշտությունը, սակայն դրա գաղափարների լիարժեք մարդկային ըմբռնումը դեռ շարունակվող աշխատանք է։ Քլեյի մաթեմատիկայի ինստիտուտը դեկտեմբերի 4-ին ընդգծել է արդյունքի պատմական նշանակությունը և մարդկային խիստ ըմբռնման անհրաժեշտությունը։ Մրցանակի շնորհումը առանձին ընթացակարգ է։</p>\n<p style=\"font-size:.9em\"><strong>Սկզբնաղբյուրներ՝</strong> <a href=\"https://leanprover-community.github.io/blog/posts/riemann-hypothesis/\" target=\"_blank\" rel=\"noopener noreferrer\">Lean-ի և Mathlib-ի հայտարարությունը</a> · <a href=\"https://math.mit.edu/~drew/grh/\" target=\"_blank\" rel=\"noopener noreferrer\">MIT-ի ստուգումները</a> · <a href=\"https://klein.mit.edu/~drew/shortgrh/\" target=\"_blank\" rel=\"noopener noreferrer\">Կրճատված ապացույցի ստուգումները</a> · <a href=\"https://www.claymath.org/news/millennium-prize-problems-update/\" target=\"_blank\" rel=\"noopener noreferrer\">Քլեյի ինստիտուտ</a>։</p>"
+def compact_verification(match):
+    section = match.group(0)
+    old_heading = '<h2>04 / Իրական Lean ստուգում</h2>'
+    if section.count(old_heading) != 1:
+        raise SystemExit("Unexpected verification heading")
+    start = section.index(old_heading)
+    technical = section[start + len(old_heading):-len('</section>')]
+    technical = technical.replace('<div class="formula">Build ≠ անկախ Comparator ստուգում ≠ պաշտոնական ճանաչում</div>', '<p><strong>Տեխնիկական տարբերակում.</strong> Ծրագրի հաջող կոմպիլացումը, անկախ ստուգիչների վավերացումը և մրցանակի շնորհումը տարբեր գործընթացներ են։</p>')
+    return section[:start] + verification_public_intro + '<details class="proof-more"><summary>Տեխնիկական մանրամասներ և ստուգման արձանագրություններ</summary><div class="proof-more-body">' + technical + '</div></details></section>'
+
+html, verify_count = re.subn(r'<section id="verify" class="card full">.*?</section>', compact_verification, html, flags=re.S)
+if verify_count != 1:
+    raise SystemExit("Missing verification section")
+html = html.replace('Դիտել ստուգումը</span>', 'Ապացույցի ստուգումը</span>')
+html = html.replace('Կարդա ստուգման արձանագրությունն ու պաշտոնական արդյունքները', 'Իմացիր՝ ինչ է հաստատվել համակարգչային ստուգմամբ')
+for control_id in ('refresh', 'status', 'logLink'):
+    if html.count('id="' + control_id + '"') != 1:
+        raise SystemExit("Missing or duplicate verification control: " + control_id)
+print("Verified compact verification section with preserved technical controls")
+
 index_path.write_text(html, encoding="utf-8")
 print("Prepared Armenian interactive glossary and proof exposition")
