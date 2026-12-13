@@ -64,10 +64,12 @@ class Translate(HTMLParser):
 def language_nav(s,english=False):
     marker='</nav>'
     if marker not in s:raise RuntimeError('Navigation not found')
-    nav='<span class="lab-language"><a lang="hy" hreflang="hy" href="index.html"'+('' if english else ' aria-current="page"')+'>Հայերեն</a><span aria-hidden="true"> | </span><a lang="en" hreflang="en" href="en.html"'+(' aria-current="page"' if english else '')+'>English</a></span>'
-    css='<style>.lab-language{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:13px}.lab-language a{margin:0;padding:5px 7px}.lab-language a[aria-current=page]{font-weight:700;border-bottom:2px solid var(--mint)}@media(max-width:530px){.lab-language{font-size:12px}}</style>'
-    script="""<script>(function(){document.querySelectorAll('.lab-language a').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href').split('#')[0]+location.hash;});});})();</script>"""
+    label='Language' if english else 'Լեզու'
+    nav='<label class="lab-language-control" for="lab-language-picker">'+label+' <select id="lab-language-picker" aria-label="'+label+'"><option value="hy" lang="hy"'+('' if english else ' selected')+'>Հայերեն</option><option value="en" lang="en"'+(' selected' if english else '')+'>English</option></select></label>'
+    css='<style>.lab-language-control{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim);white-space:nowrap}.lab-language-control select{font:500 13px var(--reading-font);padding:7px 10px;min-height:36px;border:1px solid #50657d;border-radius:8px;background:#1b2d41;color:#edf4fc;cursor:pointer}[data-lab-theme="light"] .lab-language-control select{background:#f5f2eb;border-color:#b5c6d7;color:#223c54}@media(max-width:530px){.lab-language-control{margin-left:0}.lab-language-control select{font-size:12px;padding:5px 7px}}</style>'
+    script="""<script>(function(){var el=document.getElementById('lab-language-picker');if(!el)return;el.addEventListener('change',function(){var file=el.value==='en'?'en.html':'index.html';var url=new URL(file,location.href);url.hash=location.hash;location.assign(url.href);});})();</script>"""
     return s.replace(marker,nav+marker,1).replace('</head>',css+'</head>',1).replace('</body>',script+'</body>',1)
+
 
 def publish_bilingual(source):
     # The source is the final assembled HTML, not the base template.
