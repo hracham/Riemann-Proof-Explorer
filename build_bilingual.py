@@ -71,6 +71,30 @@ def language_nav(s,english=False):
     return s.replace(marker,nav+marker,1).replace('</head>',css+'</head>',1).replace('</body>',script+'</body>',1)
 
 
+def language_metadata(s, english=False):
+    """Give each static edition its own share metadata and handle explicit language URLs."""
+    base='https://hracham.github.io/Riemann-Proof-Explorer/'
+    canonical=base+('en.html' if english else '')
+    title='Riemann Lab — Interactive Mathematical Laboratory' if english else 'Ռիմանի վարկած — ինտերակտիվ լաբորատորիա'
+    description='Explore the Riemann Hypothesis through numerical experiments, accessible mathematical explanations, Lean source code and research updates.' if english else 'Պարզ թվերի բաշխում, Ռիմանի զրոներ, Lean ապացույցի աղբյուրներ և վերարտադրելի ստուգում'
+    if english:
+        s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+html.escape(title)+'</title>',s,count=1,flags=re.S)
+    def meta(match):
+        tag=match.group(0)
+        if english and re.search(r'\bproperty=["\']og:title["\']',tag):
+            return '<meta property="og:title" content="'+html.escape(title,quote=True)+'">'
+        if english and re.search(r'\b(?:name=["\']description["\']|property=["\']og:description["\'])',tag):
+            field='name="description"' if 'name=' in tag else 'property="og:description"'
+            return '<meta '+field+' content="'+html.escape(description,quote=True)+'">'
+        return tag
+    s=re.sub(r'<meta\b[^>]*>',meta,s)
+    tags='<link rel="canonical" href="'+canonical+'"><link rel="alternate" hreflang="hy" href="'+base+'"><link rel="alternate" hreflang="en" href="'+base+'en.html"><meta property="og:url" content="'+canonical+'"><meta property="og:type" content="website"><meta property="og:locale" content="'+('en_US' if english else 'hy_AM')+'">'
+    current='en' if english else 'hy'
+    # A query parameter is only an alias; use the real static English URL for social previews.
+    route="""<script>(function(){var url=new URL(location.href);var lang=url.searchParams.get('lang');if(lang!=='en'&&lang!=='hy')return;url.searchParams.delete('lang');if(lang!=='CURRENT'){var target=new URL(lang==='en'?'en.html':'index.html',url);target.search=url.search;target.hash=url.hash;location.replace(target.href);}else{history.replaceState(history.state,'',url.href);}})();</script>""".replace('CURRENT',current)
+    return s.replace('<head>','<head>'+route+tags,1)
+
+
 def publish_bilingual(source):
     # The source is the final assembled HTML, not the base template.
     parser=Translate()
@@ -107,5 +131,5 @@ def publish_bilingual(source):
         "In summary, the formal result and independent technical checks are important milestones. A complete human-readable explanation and assessment by the mathematical community remain central next steps."
     ]
     (SITE/'summary-en.json').write_text(json.dumps({'paragraphs':paragraphs},ensure_ascii=False,indent=2),encoding='utf-8')
-    (SITE/'en.html').write_text(language_nav(en,True),encoding='utf-8')
-    return language_nav(source)
+    (SITE/'en.html').write_text(language_metadata(language_nav(en,True),True),encoding='utf-8')
+    return language_metadata(language_nav(source))
