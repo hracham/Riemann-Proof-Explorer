@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T04:09:08.478648+00:00",
+  "checked": "2026-12-15T10:35:38.048760+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -27,6 +27,55 @@
       "source": "Lean Mathlib",
       "date": "Sat, 21 Nov 2026 13:55:00 GMT",
       "kind": "news"
+    },
+    {
+      "title": "An Arithmetic Criterion for the Riemann Hypothesis",
+      "url": "https://arxiv.org/abs/2612.19682",
+      "source": "arXiv",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Nyman Beurling Criteria in Lorentz Spaces and Zero Free Regions of the Riemann Zeta Function",
+      "url": "https://arxiv.org/abs/2612.21368",
+      "source": "arXiv",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "An alternative proof of the extended Riemann hypothesis for Dedekind zeta functions",
+      "url": "https://arxiv.org/abs/2612.21460",
+      "source": "arXiv",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "The Riemann Hypothesis (Theorem) Enforces a Sharp Bound on Wormhole Amplitudes",
+      "url": "https://arxiv.org/abs/2612.21475",
+      "source": "arXiv",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Euler-Kronecker constants of modular forms: beyond Dirichlet $L$-functions",
+      "url": "https://arxiv.org/abs/2412.01803",
+      "source": "arXiv",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Deterministic polynomial-time primality testing with a single binomial congruence",
+      "url": "https://arxiv.org/abs/2611.02280",
+      "source": "arXiv",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Restricted Primorial Criteria and Second-Order Extremal Values of the Euler Totient Function Equivalent to the Riemann Hypothesis",
+      "url": "https://arxiv.org/abs/2612.05104",
+      "source": "arXiv",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
     }
   ]
 }
