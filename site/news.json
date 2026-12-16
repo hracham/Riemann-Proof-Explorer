@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T10:35:38.048760+00:00",
+  "checked": "2026-12-16T06:20:54.100824+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -75,6 +75,20 @@
       "url": "https://arxiv.org/abs/2612.05104",
       "source": "arXiv",
       "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Surfaces associated to zeros of Dirichlet $L$-functions",
+      "url": "https://arxiv.org/abs/2612.24799",
+      "source": "arXiv",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Arithmetic means and Dedekind zeta functions, I",
+      "url": "https://arxiv.org/abs/2612.24952",
+      "source": "arXiv",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
