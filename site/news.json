@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T21:31:24.147166+00:00",
+  "checked": "2026-12-17T18:13:24.330411+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -46,7 +46,7 @@
       "title": "An alternative proof of the extended Riemann hypothesis for Dedekind zeta functions",
       "url": "https://arxiv.org/abs/2612.21460",
       "source": "arXiv",
-      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -89,6 +89,20 @@
       "url": "https://arxiv.org/abs/2612.24952",
       "source": "arXiv",
       "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Farey discrepancy, Gaussian smoothing, and sparse sampling of the zeta-zero boundary",
+      "url": "https://arxiv.org/abs/2612.25953",
+      "source": "arXiv",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Extreme values of the Riemann zeta function near zeros",
+      "url": "https://arxiv.org/abs/2612.26363",
+      "source": "arXiv",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
