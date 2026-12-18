@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T18:13:24.330411+00:00",
+  "checked": "2026-12-18T17:59:20.133388+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -88,7 +88,7 @@
       "title": "Arithmetic means and Dedekind zeta functions, I",
       "url": "https://arxiv.org/abs/2612.24952",
       "source": "arXiv",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -103,6 +103,62 @@
       "url": "https://arxiv.org/abs/2612.26363",
       "source": "arXiv",
       "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Large Values of the Derivatives of Dirichlet $L$-Functions at Their Zeros",
+      "url": "https://arxiv.org/abs/2612.27845",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Small nonzero central values of Dirichlet L-functions",
+      "url": "https://arxiv.org/abs/2612.27895",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "The upper tail of maximal character sums of fixed odd order",
+      "url": "https://arxiv.org/abs/2612.28150",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications",
+      "url": "https://arxiv.org/abs/2612.28560",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Twisted Correlations of Zeta Zeros",
+      "url": "https://arxiv.org/abs/2612.29060",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Average analytic rank for the $L$-functions of the elliptic curves $y^2=x^3-dx$",
+      "url": "https://arxiv.org/abs/2608.06286",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "On variants of P\\'olya's conjecture",
+      "url": "https://arxiv.org/abs/2608.27130",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Voronin--Bagchi Universality and Proof Compression--Dependent Undecidability of the Riemann Hypothesis in ZFC and ZF",
+      "url": "https://arxiv.org/abs/2611.31469",
+      "source": "arXiv",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
