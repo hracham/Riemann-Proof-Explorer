@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T17:37:10.085845+00:00",
+  "checked": "2026-12-21T21:27:51.604444+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -159,6 +159,55 @@
       "url": "https://arxiv.org/abs/2611.31469",
       "source": "arXiv",
       "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "A primality test for numbers of the form $2^sp^nR-1$",
+      "url": "https://arxiv.org/abs/2612.29458",
+      "source": "arXiv",
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Zeta annihilation operator on phase space and the Riemann zeros",
+      "url": "https://arxiv.org/abs/2612.31091",
+      "source": "arXiv",
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Bounds for Moments of Twisted Fourier coefficients of Modular Forms",
+      "url": "https://arxiv.org/abs/2412.12515",
+      "source": "arXiv",
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "The $\\theta = \\infty$ Conjecture and the Riemann Hypothesis for Automorphic $L$-functions",
+      "url": "https://arxiv.org/abs/2605.24363",
+      "source": "arXiv",
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Joint Complex Moments of the Riemann Zeta Function and Its Derivative",
+      "url": "https://arxiv.org/abs/2611.21551",
+      "source": "arXiv",
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Study GRH via pNB (S'il vous pla\\^it)",
+      "url": "https://arxiv.org/abs/2612.18792",
+      "source": "arXiv",
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "A Quantum Model from the Riemann-Siegel Formula",
+      "url": "https://arxiv.org/abs/2611.31116",
+      "source": "arXiv",
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
