@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T21:27:51.604444+00:00",
+  "checked": "2026-12-22T19:49:30.611633+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -39,7 +39,7 @@
       "title": "Nyman Beurling Criteria in Lorentz Spaces and Zero Free Regions of the Riemann Zeta Function",
       "url": "https://arxiv.org/abs/2612.21368",
       "source": "arXiv",
-      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -120,10 +120,10 @@
       "kind": "research"
     },
     {
-      "title": "The upper tail of maximal character sums of fixed odd order",
+      "title": "Explicit bounds for odd order character sums",
       "url": "https://arxiv.org/abs/2612.28150",
       "source": "arXiv",
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -208,6 +208,55 @@
       "url": "https://arxiv.org/abs/2611.31116",
       "source": "arXiv",
       "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "A logarithmic secondary term in the first moment of quartic Dirichlet $L$-functions",
+      "url": "https://arxiv.org/abs/2612.32735",
+      "source": "arXiv",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Cancellation in ternary M\\\"obius sums with one small variable",
+      "url": "https://arxiv.org/abs/2612.32741",
+      "source": "arXiv",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "A half-plane bound for spectral zeta zeros on round spheres",
+      "url": "https://arxiv.org/abs/2612.33189",
+      "source": "arXiv",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Tracing conjecture for Q-analogs of Dirichlet L-functions",
+      "url": "https://arxiv.org/abs/2612.33704",
+      "source": "arXiv",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "A machine-checked weighted M\\\"obius bound for the short-divisor Goldbach reduction",
+      "url": "https://arxiv.org/abs/2612.32446",
+      "source": "arXiv",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Pair correlation for sums of two ordinates of zeros of the Riemann zeta function",
+      "url": "https://arxiv.org/abs/2502.20569",
+      "source": "arXiv",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Bounds for the residue of Dedekind zeta functions under GRH and applications",
+      "url": "https://arxiv.org/abs/2610.14257",
+      "source": "arXiv",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
