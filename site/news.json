@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T19:49:30.611633+00:00",
+  "checked": "2026-12-23T19:27:50.045072+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -214,7 +214,7 @@
       "title": "A logarithmic secondary term in the first moment of quartic Dirichlet $L$-functions",
       "url": "https://arxiv.org/abs/2612.32735",
       "source": "arXiv",
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "date": "Wed, 23 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -257,6 +257,20 @@
       "url": "https://arxiv.org/abs/2610.14257",
       "source": "arXiv",
       "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Analytic Continuation and Roots of Subset Partition Zeta Functions",
+      "url": "https://arxiv.org/abs/2612.35922",
+      "source": "arXiv",
+      "date": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Riemann zeta zeros as 1-d Dirac eigenvalues",
+      "url": "https://arxiv.org/abs/2612.37040",
+      "source": "arXiv",
+      "date": "Wed, 23 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
