@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T19:27:50.045072+00:00",
+  "checked": "2026-12-24T19:25:12.750710+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -271,6 +271,41 @@
       "url": "https://arxiv.org/abs/2612.37040",
       "source": "arXiv",
       "date": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Infinitely many Williams numbers",
+      "url": "https://arxiv.org/abs/2612.38104",
+      "source": "arXiv",
+      "date": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "The ratios conjecture for the Riemann zeta function",
+      "url": "https://arxiv.org/abs/2612.38276",
+      "source": "arXiv",
+      "date": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alp\\\"oge and OpenAI",
+      "url": "https://arxiv.org/abs/2612.39031",
+      "source": "arXiv",
+      "date": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Champions of the Riemann zeta function",
+      "url": "https://arxiv.org/abs/2612.39589",
+      "source": "arXiv",
+      "date": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Beurling's Uniqueness Conjecture: When It Fails and When It Holds",
+      "url": "https://arxiv.org/abs/2611.37453",
+      "source": "arXiv",
+      "date": "Thu, 24 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
