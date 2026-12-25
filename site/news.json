@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-24T19:25:12.750710+00:00",
+  "checked": "2026-12-25T19:12:49.484401+00:00",
   "sources": {
-    "Nature": "ok",
+    "Nature": "error: HTTP Error 503: Backend is unhealthy",
     "Terence Tao": "ok",
     "Lean Mathlib": "ok",
     "arXiv": "ok"
@@ -306,6 +306,27 @@
       "url": "https://arxiv.org/abs/2611.37453",
       "source": "arXiv",
       "date": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions",
+      "url": "https://arxiv.org/abs/2612.41354",
+      "source": "arXiv",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Theory and applications of Hardy-space resultants",
+      "url": "https://arxiv.org/abs/2612.41445",
+      "source": "arXiv",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Ratios conjecture of quadratic Hecke $L$-functions of prime-related moduli",
+      "url": "https://arxiv.org/abs/2404.05081",
+      "source": "arXiv",
+      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
