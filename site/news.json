@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-28T23:12:22.101094+00:00",
+  "checked": "2026-12-29T20:38:18.442660+00:00",
   "sources": {
-    "Nature": "error: HTTP Error 503: Backend is unhealthy",
+    "Nature": "ok",
     "Terence Tao": "ok",
     "Lean Mathlib": "ok",
     "arXiv": "ok"
@@ -221,7 +221,7 @@
       "title": "Cancellation in ternary M\\\"obius sums with one small variable",
       "url": "https://arxiv.org/abs/2612.32741",
       "source": "arXiv",
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -319,7 +319,7 @@
       "title": "Theory and applications of Hardy-space resultants",
       "url": "https://arxiv.org/abs/2612.41445",
       "source": "arXiv",
-      "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -327,6 +327,62 @@
       "url": "https://arxiv.org/abs/2404.05081",
       "source": "arXiv",
       "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "On the Limitations of the Montgomery-Odlyzko Method for the Riemann Zeta Function",
+      "url": "https://arxiv.org/abs/2612.43090",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "A Fewer-Zeta-Zeros Proof of an Explicit Mertens Lower Bound for Lean Using the Riemann Hypothesis",
+      "url": "https://arxiv.org/abs/2612.43941",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Murmurations of quadratic twists of modular $L$-functions",
+      "url": "https://arxiv.org/abs/2612.44114",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Quadratic character sums with multiplicative coefficients",
+      "url": "https://arxiv.org/abs/2508.16967",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Large quadratic character sums",
+      "url": "https://arxiv.org/abs/2509.07651",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Large quadratic character sums with multiplicative coefficients",
+      "url": "https://arxiv.org/abs/2509.20192",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Large values of quadratic character sums",
+      "url": "https://arxiv.org/abs/2608.15773",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "Smooth approximations to character sums and zeta sums",
+      "url": "https://arxiv.org/abs/2611.11389",
+      "source": "arXiv",
+      "date": "Tue, 29 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
