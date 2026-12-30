@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T20:38:18.442660+00:00",
+  "checked": "2026-12-30T23:46:35.942499+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -85,10 +85,10 @@
       "kind": "research"
     },
     {
-      "title": "Arithmetic means and Dedekind zeta functions, I",
+      "title": "The Local--Global Reflection Conjecture, I",
       "url": "https://arxiv.org/abs/2612.24952",
       "source": "arXiv",
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "date": "Wed, 30 Dec 2026 00:00:00 -0500",
       "kind": "research"
     },
     {
@@ -383,6 +383,13 @@
       "url": "https://arxiv.org/abs/2611.11389",
       "source": "arXiv",
       "date": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "On Goldbach numbers in short intervals",
+      "url": "https://arxiv.org/abs/2612.46954",
+      "source": "arXiv",
+      "date": "Wed, 30 Dec 2026 00:00:00 -0500",
       "kind": "research"
     }
   ]
