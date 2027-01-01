@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T20:25:26.403668+00:00",
+  "checked": "2027-01-01T20:40:41.241917+00:00",
   "sources": {
     "Nature": "ok",
     "Terence Tao": "ok",
@@ -397,6 +397,20 @@
       "url": "https://arxiv.org/abs/2612.48714",
       "source": "arXiv",
       "date": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "On the $k$-tuples conjecture for sums of two squares",
+      "url": "https://arxiv.org/abs/2612.49952",
+      "source": "arXiv",
+      "date": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "kind": "research"
+    },
+    {
+      "title": "The XXX chain, Gaudin magnets and Riemann zeros",
+      "url": "https://arxiv.org/abs/2612.50344",
+      "source": "arXiv",
+      "date": "Fri, 01 Jan 2027 00:00:00 -0500",
       "kind": "research"
     }
   ]
